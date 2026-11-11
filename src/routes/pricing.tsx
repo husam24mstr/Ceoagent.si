@@ -36,7 +36,7 @@ function PricingPage() {
       <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-gold/15 blur-3xl" />
       <div className="relative grid gap-10 md:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] md:items-center">
         <div><p className="flex items-center gap-2 text-xs font-semibold uppercase text-gold"><Gem className="h-4 w-4" /> Exclusive · One owner only</p><h2 id="acquisition-title" className="mt-4 text-3xl font-semibold text-gold sm:text-4xl">{acquisitionTier.name}</h2><p className="mt-4 text-muted-foreground">Own CeoAgent.si outright — the premium domain, the complete product, and the brand. A turnkey Super Intelligence SaaS, ready to launch.</p>
-          <Button asChild variant="gold" className="mt-8 h-14 w-full border-gold bg-gold px-8 text-base font-semibold text-background hover:bg-gold/90 hover:text-background sm:w-auto"><a href={acquisitionDestination} target="_blank" rel="noopener noreferrer">{acquisitionTier.cta}<ArrowUpRight /></a></Button>
+          <Button asChild variant="gold" className="mt-8 h-14 w-full border-gold bg-gold px-8 text-base font-semibold text-gold-foreground hover:bg-gold/90 hover:text-gold-foreground sm:w-auto"><a href={acquisitionDestination} target="_blank" rel="noopener noreferrer">{acquisitionTier.cta}<ArrowUpRight /></a></Button>
           <p className="mt-4 text-xs text-muted-foreground">Private offers: <a className="text-gold underline-offset-4 hover:underline" href={offerDestination}>{offerDestination.replace("mailto:", "")}</a></p></div>
         <ul className="grid gap-4 sm:grid-cols-2">{acquisitionTier.features.map(f => <li key={f} className="flex gap-3 text-sm leading-relaxed"><Check className="mt-0.5 h-4 w-4 shrink-0 text-gold" />{f}</li>)}</ul>
       </div>
