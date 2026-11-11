@@ -5,7 +5,7 @@ import { getEngine } from "./engines";
 const Input = z.object({ slug: z.string().min(1).max(80), scenario: z.string().trim().min(10, "Describe your scenario in at least 10 characters.").max(2000) });
 
 export const generateRecommendation = createServerFn({ method: "POST" })
-  .inputValidator((data: unknown) => Input.parse(data))
+  .validator((data: unknown) => Input.parse(data))
   .handler(async ({ data }): Promise<{ text: string } | { error: string }> => {
     const engine = getEngine(data.slug);
     if (!engine) return { error: "Unknown engine." };
@@ -18,10 +18,8 @@ export const generateRecommendation = createServerFn({ method: "POST" })
       const result = streamText({
         model: provider.responses("openai/gpt-6-astra"),
         maxRetries: 0,
-        messages: [
-          { role: "system", content: `You are the ${engine.title} engine of CeoAgent.si, a Super Intelligence strategic co-pilot for founders. Focus: ${engine.summary} Primary measure: ${engine.measure}. Write a concise executive recommendation (max 180 words) as: one-line verdict, 3 numbered actions, key risk, and a 30-day metric to watch. Plain text, no markdown headings. Never use the word "AI"; say "SI" if needed.` },
-          { role: "user", content: data.scenario },
-        ],
+        instructions: `You are the ${engine.title} engine of CeoAgent.si, a Super Intelligence strategic co-pilot for founders. Focus: ${engine.summary} Primary measure: ${engine.measure}. Write a concise executive recommendation (max 180 words) as: one-line verdict, 3 numbered actions, key risk, and a 30-day metric to watch. Plain text, no markdown headings. Never use the word "AI"; say "SI" if needed.`,
+        messages: [{ role: "user", content: data.scenario }],
         providerOptions: { openai: { store: false, forceReasoning: true, reasoningEffort: "low", reasoningSummary: "auto", include: ["reasoning.encrypted_content"] } },
       });
       const text = (await result.text).trim();
