@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, Database, Cpu, FileChartColumn, ShieldCheck } fr
 import { Button } from "@/components/ui/button";
 import { engines, getEngine } from "@/lib/engines";
 import { EngineConsole } from "@/components/engine-console";
+import { StrategicAdvisor } from "@/components/strategic-advisor";
 import { LegalLinks } from "@/components/legal-links";
 import { StrategicNotFound } from "@/components/strategic-not-found";
 
@@ -38,6 +39,7 @@ function EnginePage() {
     <motion.main key={slug} initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .35 }} className="mx-auto max-w-6xl px-6">
       <section className="border-b border-border pb-12 pt-12 sm:pt-16"><p className="flex items-center gap-3 text-xs font-medium uppercase text-primary"><Icon className="h-4 w-4" /> Engine {String(index + 1).padStart(2, "0")} / Executive intelligence</p><h1 className="mt-6 max-w-4xl text-4xl font-semibold leading-tight sm:text-5xl">{engine.title}</h1><p className="mt-5 max-w-2xl text-lg leading-relaxed text-muted-foreground">{engine.summary}</p><div className="mt-7 flex flex-wrap gap-6 text-xs text-muted-foreground"><span className="flex items-center gap-2"><ShieldCheck className="h-4 w-4 text-primary" /> Isolated sandbox</span><span>Scenario-driven modeling</span><span>Executive output</span></div></section>
       <EngineConsole key={slug} engine={engine} />
+      <StrategicAdvisor key={`advisor-${slug}`} engine={engine} />
       <section className="grid gap-10 border-t border-border py-14 md:grid-cols-2"><div><p className="text-xs font-medium uppercase text-primary">Inside the engine</p><h2 className="mt-3 text-2xl font-semibold">From signals to strategy.</h2><p className="mt-5 text-sm leading-relaxed text-muted-foreground">{engine.explanation}</p><p className="mt-5 text-sm leading-relaxed text-muted-foreground">This sandbox applies transparent scenario assumptions to your inputs. Production deployment would require verified source data and calibrated models.</p></div><div aria-label="Engine architecture" className="flex flex-col justify-center gap-3">{[{ icon: Database, title: engine.source, detail: "01 / INPUT LAYER" }, { icon: Cpu, title: engine.model, detail: "02 / SI MODELING" }, { icon: FileChartColumn, title: "Executive recommendations", detail: "03 / DECISION LAYER" }].map(({ icon: StepIcon, title, detail }, i) => <div key={title}><div className="flex items-center gap-4 border-l-2 border-primary bg-surface px-5 py-4"><StepIcon className="h-6 w-6 shrink-0 text-primary" /><div><p className="font-mono text-[10px] text-muted-foreground">{detail}</p><p className="mt-1 text-sm font-medium">{title}</p></div></div>{i < 2 && <div className="ml-8 h-3 border-l border-primary/30" />}</div>)}</div></section>
       <footer className="flex flex-wrap items-center justify-between gap-5 border-t border-border py-8"><p className="text-xs text-muted-foreground">© 2026 CeoAgent.si · Super Intelligence</p><LegalLinks />{next && <Button asChild variant="glass"><Link to="/engines/$slug" params={{ slug: next.slug }}>Next engine <ArrowRight /></Link></Button>}</footer>
     </motion.main>
