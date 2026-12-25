@@ -27,9 +27,9 @@ import {
 } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
-import { ACQUISITION_URL, CONTACT_EMAIL } from "@/lib/brand";
+import { CONTACT_EMAIL } from "@/lib/brand";
 import { SIChatDemo } from "@/components/si-chat-demo";
-import { PrivateOfferForm } from "@/components/private-offer-form";
+import { WaitlistForm } from "@/components/waitlist-form";
 import { engines } from "@/lib/engines";
 import { LegalLinks } from "@/components/legal-links";
 
@@ -61,33 +61,32 @@ export const Route = createFileRoute("/")({
   staticData: { sitemap: true },
   head: () => ({
     meta: [
-      { title: "CeoAgent.si | Super Intelligence Engine" },
+      { title: "CeoAgent.si | Your AI chief of staff" },
       {
         name: "description",
         content:
-          "CeoAgent.si - The Super Intelligence Engine for C-Level Leaders. Premium digital asset for acquisition.",
+          "CeoAgent.si turns your situation and numbers into a decision memo and weekly executive brief for founders, executives, and agencies.",
       },
-      { property: "og:title", content: "CeoAgent.si | Super Intelligence Engine" },
+      { property: "og:title", content: "CeoAgent.si | Your AI chief of staff" },
       {
         property: "og:description",
         content:
-          "CeoAgent.si - The Super Intelligence Engine for C-Level Leaders. Premium digital asset for acquisition.",
+          "CeoAgent.si turns your situation and numbers into a decision memo and weekly executive brief for founders, executives, and agencies.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:site_name", content: "CeoAgent.si" },
-      { property: "og:url", content: "https://founder-strategy-copilot.lovable.app/" },
+      { property: "og:url", content: "https://www.ceoagent.si/" },
       { property: "og:locale", content: "en_US" },
-      { name: "twitter:title", content: "CeoAgent.si | Super Intelligence Engine" },
-      { name: "twitter:description", content: "CeoAgent.si - The Super Intelligence Engine for C-Level Leaders. Premium digital asset for acquisition." },
+      { name: "twitter:title", content: "CeoAgent.si | Your AI chief of staff" },
+      { name: "twitter:description", content: "CeoAgent.si turns your situation and numbers into a decision memo and weekly executive brief for founders, executives, and agencies." },
       { name: "robots", content: "index, follow" },
     ],
-    links: [{ rel: "canonical", href: "https://founder-strategy-copilot.lovable.app/" }],
+    links: [{ rel: "canonical", href: "https://www.ceoagent.si/" }],
   }),
   component: Index,
 });
 
-const DYNADOT = ACQUISITION_URL;
 const CONTACT = `mailto:${CONTACT_EMAIL}`;
 
 const fadeUp = {
@@ -101,49 +100,49 @@ const capabilities = [
   {
     icon: Radar,
     title: "Predictive Market Dynamics",
-    text: "Anticipates market shifts and competitor moves before they happen using advanced SI pattern recognition.",
-    metric: { value: "94%", label: "forecast accuracy", delta: "+12 pts vs. analyst baseline" },
+    text: "Explore market shifts and competitor moves with structured scenarios before you commit.",
+    metric: { value: "Scenarios", label: "market outlooks", delta: "assumptions made explicit" },
   },
   {
     icon: Boxes,
-    title: "Autonomous Resource Allocation",
-    text: "Optimizes budget and human capital dynamically across the organization.",
-    metric: { value: "31%", label: "cost efficiency gained", delta: "reallocated in real time" },
+    title: "Resource Allocation",
+    text: "Compare budget and hiring trade-offs against the priorities you set.",
+    metric: { value: "Trade-offs", label: "budget and hiring", delta: "options, ranked" },
   },
   {
     icon: BarChart3,
     title: "Automated Board Reporting",
-    text: "Generates comprehensive, data-backed C-level reports and action items instantly.",
-    metric: { value: "40 hrs", label: "saved per quarter", delta: "board-ready in seconds" },
+    text: "Turn your inputs into a clear board-style report with owners and next actions.",
+    metric: { value: "Memo", label: "board-ready format", delta: "decisions and owners" },
   },
   {
     icon: ShieldAlert,
     title: "Risk & Crisis Mitigation",
     text: "Simulates potential business risks and provides preemptive strategic protocols.",
-    metric: { value: "2,400+", label: "scenarios simulated", delta: "per strategic cycle" },
+    metric: { value: "Risks", label: "stress-tested", delta: "mitigations attached" },
   },
   {
     icon: LineChart,
-    title: "Real-time KPI Engine",
-    text: "Monitors company-wide performance autonomously, identifying bottlenecks without human input.",
-    metric: { value: "24/7", label: "autonomous monitoring", delta: "bottlenecks flagged instantly" },
+    title: "KPI Review",
+    text: "Review the metrics you provide and surface bottlenecks worth your attention.",
+    metric: { value: "KPIs", label: "reviewed weekly", delta: "bottlenecks surfaced" },
   },
   {
     icon: Handshake,
     title: "M&A Deal Flow Analysis",
-    text: "Evaluates mergers and acquisitions instantly using global market datasets.",
-    metric: { value: "M&A", label: "deal intelligence", delta: "Global datasets. Decisive perspective." },
+    text: "Assess a potential acquisition against your criteria, risks, and walk-away points.",
+    metric: { value: "M&A", label: "deal review", delta: "criteria before commitment" },
   },
   {
     icon: Coins,
     title: "Capital Efficiency Simulator",
     text: "Models cash flow and runway across thousands of economic scenarios.",
-    metric: { value: "Runway", label: "scenario modeling", delta: "Capital decisions, stress-tested." },
+    metric: { value: "Runway", label: "scenario modeling", delta: "capital decisions, stress-tested" },
   },
   {
     icon: ScanSearch,
     title: "Competitor Reverse-Engineering",
-    text: "Decodes rival strategies by analyzing public data and supply chain signals.",
+    text: "Organize what you know about rivals into a clearer view of their likely moves.",
     metric: { value: "Signals", label: "competitive intelligence", delta: "A sharper view of your market." },
   },
 ];
@@ -152,20 +151,20 @@ const steps = [
   {
     icon: Database,
     step: "01",
-    title: "Data Ingestion",
-    text: "CeoAgent securely connects to your finance, sales, product and operations data streams.",
+    title: "Share your situation",
+    text: "Describe the decision and add the numbers you have — revenue, runway, pipeline, or team capacity.",
   },
   {
     icon: BrainCircuit,
     step: "02",
-    title: "SI Processing",
-    text: "The Super Intelligence core models scenarios, detects patterns and weighs strategic trade-offs.",
+    title: "SI analysis",
+    text: "CeoAgent weighs scenarios, risks, and trade-offs, and shows the assumptions behind its view.",
   },
   {
     icon: ArrowUpRight,
     step: "03",
-    title: "Strategic Output",
-    text: "You receive decisive, board-grade recommendations, reports and action items — around the clock.",
+    title: "Decision memo + brief",
+    text: "Get a decision memo now and a weekly executive brief that keeps priorities, risks, and owners in view.",
   },
 ];
 
@@ -183,9 +182,9 @@ function Capabilities() {
     <section id="capabilities" className="mx-auto max-w-6xl px-6 py-24">
       <motion.div {...fadeUp} className="max-w-2xl">
         <span className="text-xs font-semibold uppercase  text-gold">Capabilities</span>
-        <h2 className="mt-3 text-3xl font-bold  sm:text-4xl">Eight engines. One executive mind.</h2>
+        <h2 className="mt-3 text-3xl font-bold  sm:text-4xl">Eight engines. One decision workflow.</h2>
         <p className="mt-4 text-muted-foreground">
-          Strategic clarity across every dimension of your business.
+          Pick the lens that fits the decision — market, capital, risk, KPIs, or competitors — and get the same clear memo format back. Demos are illustrative; bring your own numbers for a real brief.
         </p>
       </motion.div>
 
@@ -273,25 +272,24 @@ function Index() {
         <div className="hero-shade absolute inset-0 -z-10" />
         <div className="mx-auto max-w-6xl px-6 py-20 sm:py-24">
           <motion.div {...fadeUp} className="max-w-2xl">
-            <span className="flex items-center gap-3 text-xs font-medium uppercase text-gold"><span className="h-px w-8 bg-gold" /> SI Fractional CEO</span>
+            <span className="flex items-center gap-3 text-xs font-medium uppercase text-gold"><span className="h-px w-8 bg-gold" /> AI chief of staff · Early access</span>
             <h1 className="mt-7 text-6xl font-semibold leading-none sm:text-7xl">CeoAgent<span className="text-gold">.si</span></h1>
-            <h2 className="mt-7 max-w-xl text-3xl font-medium leading-tight sm:text-4xl">The Super Intelligence Engine for C-Level Leaders.</h2>
-            <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground sm:text-lg">Your fractional CEO and strategic co-pilot — anticipating risk, connecting the signals, and delivering decisive executive guidance.</p>
+            <h2 className="mt-7 max-w-xl text-3xl font-medium leading-tight sm:text-4xl">Your situation in. A decision memo out.</h2>
+            <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground sm:text-lg">CeoAgent.si is an AI chief of staff for solo founders, SMB executives, and agencies. Share your numbers and the decision you face — get a clear memo today and a weekly executive brief that keeps you ahead of it.</p>
             <div className="mt-9 flex flex-wrap gap-3">
-              <Button asChild variant="premium" className="breathing h-12 px-6"><a href="#capabilities">Explore Capabilities <ArrowRight /></a></Button>
-              <Button asChild variant="glass" className="h-12 px-6"><a href="#contact">Contact Us <ArrowUpRight /></a></Button>
+              <Button asChild variant="premium" className="breathing h-12 px-6"><a href="#capabilities">Try the demo <ArrowRight /></a></Button>
+              <Button asChild variant="glass" className="h-12 px-6"><a href="#waitlist">Join the waitlist <ArrowUpRight /></a></Button>
             </div>
-            <div className="mt-14 flex flex-wrap gap-x-8 gap-y-4 border-t border-border pt-6 text-xs text-muted-foreground"><span>Executive-grade intelligence</span><span>Global strategic perspective</span><span>Always-on analysis</span></div>
+            <div className="mt-14 flex flex-wrap gap-x-8 gap-y-4 border-t border-border pt-6 text-xs text-muted-foreground"><span>For founders &amp; small teams</span><span>For SMB CEOs &amp; executives</span><span>For agencies &amp; consultants</span></div>
           </motion.div>
         </div>
       </section>
 
-      <section id="integrations" className="border-b border-border px-6 py-12">
-        <div className="mx-auto max-w-6xl">
-          <div className="flex flex-col gap-8 lg:flex-row lg:items-center lg:justify-between">
-            <div><p className="text-xs font-semibold uppercase text-gold">Enterprise integrations</p><h2 className="mt-3 text-lg font-medium">Connected to your enterprise ecosystem.</h2></div>
-            <div className="integration-strip grid grid-cols-2 items-center gap-x-12 gap-y-7 text-muted-foreground sm:grid-cols-4"><span className="text-3xl font-extrabold italic">SAP</span><span className="text-xl font-medium uppercase">Oracle</span><span className="text-xl font-semibold">Salesforce</span><span className="flex items-center gap-2 text-xl font-medium"><span aria-hidden="true">✳</span> Snowflake</span></div>
-          </div>
+      <section id="audiences" className="border-b border-border px-6 py-12">
+        <div className="mx-auto grid max-w-6xl gap-8 md:grid-cols-3">
+          {[["Solo founders & small teams", "Validate strategy, watch runway, and decide what to focus on this week — without hiring a chief of staff."], ["SMB CEOs & executives", "Turn scattered updates into a weekly brief your leadership team can act on, with risks and owners attached."], ["Agencies & consultants", "Produce consistent, client-ready decision memos and briefs across every account you advise."]].map(([title, text]) => (
+            <div key={title}><p className="text-xs font-semibold uppercase text-gold">{title}</p><p className="mt-3 text-sm leading-relaxed text-muted-foreground">{text}</p></div>
+          ))}
         </div>
       </section>
 
@@ -305,7 +303,7 @@ function Index() {
           <motion.div {...fadeUp} className="max-w-2xl">
             <span className="text-xs font-semibold uppercase  text-gold">How It Works</span>
             <h2 className="mt-3 text-3xl font-bold  sm:text-4xl">
-              From raw data to executive decisions.
+              From your numbers to a decision you can defend.
             </h2>
           </motion.div>
           <div className="mt-12 grid gap-6 md:grid-cols-3">
@@ -332,12 +330,12 @@ function Index() {
         <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[1.15fr_1fr]">
           <motion.div {...fadeUp}>
             <ShieldCheck className="h-9 w-9 text-gold" />
-            <p className="mt-6 text-xs font-semibold uppercase text-gold">Enterprise security</p>
-            <h2 className="mt-3 text-3xl font-semibold sm:text-4xl">Military-Grade Security</h2>
-            <p className="mt-5 max-w-xl leading-relaxed text-muted-foreground">Military-Grade Security: SOC-2 Type II Compliant, End-to-End Encryption, and Zero-Data Retention SI Models.</p>
+            <p className="mt-6 text-xs font-semibold uppercase text-gold">Trust &amp; privacy</p>
+            <h2 className="mt-3 text-3xl font-semibold sm:text-4xl">Honest about where we are</h2>
+            <p className="mt-5 max-w-xl leading-relaxed text-muted-foreground">CeoAgent.si is in early access. We would rather tell you exactly what is live, what is illustrative, and what is planned than borrow enterprise badges we have not earned yet.</p>
           </motion.div>
           <div className="divide-y divide-border">
-            {[[ShieldCheck, "SOC-2 Type II Compliant", "A rigorous standard for enterprise trust."], [LockKeyhole, "End-to-End Encryption", "Confidentiality at every stage."], [Fingerprint, "Zero-Data Retention", "Your strategic intelligence stays yours."]].map(([Icon, title, text]) => {
+            {[[ShieldCheck, "Illustrative demos, labeled", "Demo figures are examples, not your company data and not measured performance claims."], [LockKeyhole, "Private by default", "Waitlist details are stored for early-access contact only and are not publicly readable."], [Fingerprint, "Controls on the roadmap", "SSO, audit logs, and data connectors are planned — we will say so plainly until they ship."]].map(([Icon, title, text]) => {
               const SecurityIcon = Icon as typeof ShieldCheck;
               return <div key={String(title)} className="flex gap-5 py-6 first:pt-0 last:pb-0"><SecurityIcon className="mt-1 h-5 w-5 shrink-0 text-primary" /><div><h3 className="font-medium">{String(title)}</h3><p className="mt-2 text-sm text-muted-foreground">{String(text)}</p></div></div>;
             })}
@@ -345,25 +343,25 @@ function Index() {
         </div>
       </section>
 
-      <section id="contact" className="acquisition-band px-6 py-20 sm:py-24">
+      <section id="waitlist" className="waitlist-band px-6 py-20 sm:py-24">
         <motion.div {...fadeUp} className="mx-auto max-w-5xl text-center">
           <Gem className="mx-auto h-8 w-8 text-gold icon-pulse" />
-          <p className="mt-6 text-xs font-semibold uppercase text-muted-foreground">An exceptional digital asset</p>
-          <h2 className="mt-4 text-3xl font-semibold leading-tight sm:text-5xl"><span className="text-gold">CeoAgent.si</span> is a premium digital asset currently available for acquisition.</h2>
-          <Button asChild variant="gold" className="mt-9 h-12 px-8 shadow-[0_0_28px_-6px_var(--gold)] hover:shadow-[0_0_40px_-4px_var(--gold)]"><a href={DYNADOT} target="_blank" rel="noopener noreferrer">Buy this Domain <ArrowUpRight /></a></Button>
-          <div className="mx-auto max-w-2xl"><PrivateOfferForm /></div>
+          <p className="mt-6 text-xs font-semibold uppercase text-muted-foreground">Early access</p>
+          <h2 className="mt-4 text-3xl font-semibold leading-tight sm:text-5xl">Be first to put <span className="text-gold">CeoAgent.si</span> to work.</h2>
+          <p className="mx-auto mt-5 max-w-2xl text-muted-foreground">Accounts are opening in stages for founders, executives, and agencies. Join the waitlist, try the demo, and see <a className="text-gold underline-offset-4 hover:underline" href="/pricing">early-access pricing</a>.</p>
+          <div className="mx-auto max-w-2xl"><WaitlistForm /></div>
         </motion.div>
       </section>
 
       <footer className="px-6 pb-8 pt-20">
         <div className="mx-auto max-w-6xl">
           <div className="grid gap-12 pb-16 md:grid-cols-[2fr_1fr_1fr_1fr]">
-            <div><Logo /><p className="mt-5 text-xl font-semibold">CeoAgent.si</p><p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">Super Intelligence.<br />Executive perspective.</p><a href={CONTACT} className="mt-6 inline-flex items-center gap-2 text-sm text-gold"><Mail className="h-4 w-4" /> Private inquiries <ArrowUpRight className="h-3 w-3" /></a></div>
-            <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Platform</h3><nav aria-label="Platform" className="mt-6 flex flex-col gap-4 text-sm"><a className="nav-link" href="#capabilities">Capabilities</a><a className="nav-link" href="#integrations">Integrations</a><a className="nav-link" href="#about">How It Works</a><a className="nav-link" href="#security">Enterprise Security</a></nav></div>
-            <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Company</h3><nav aria-label="Company" className="mt-6 flex flex-col gap-4 text-sm"><a className="nav-link" href="#contact">Contact</a><a className="nav-link" href={DYNADOT} target="_blank" rel="noopener noreferrer">Acquire Domain ↗</a></nav></div>
+            <div><Logo /><p className="mt-5 text-xl font-semibold">CeoAgent.si</p><p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">Your AI chief of staff.<br />Decision memos and weekly briefs.</p><a href={CONTACT} className="mt-6 inline-flex items-center gap-2 text-sm text-gold"><Mail className="h-4 w-4" /> Support <ArrowUpRight className="h-3 w-3" /></a></div>
+            <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Platform</h3><nav aria-label="Platform" className="mt-6 flex flex-col gap-4 text-sm"><a className="nav-link" href="#capabilities">Capabilities</a><a className="nav-link" href="#audiences">Who it is for</a><a className="nav-link" href="#about">How It Works</a><a className="nav-link" href="#security">Trust &amp; Privacy</a></nav></div>
+            <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Company</h3><nav aria-label="Company" className="mt-6 flex flex-col gap-4 text-sm"><a className="nav-link" href="#waitlist">Join the waitlist</a><a className="nav-link" href="/pricing">Pricing</a></nav></div>
             <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Trust & Legal</h3><nav aria-label="Trust and legal" className="mt-6 flex flex-col gap-4 text-sm"><LegalLinks /><a href="#security" className="nav-link">Security</a></nav></div>
           </div>
-          <div className="flex flex-col justify-between gap-5 border-t border-border pt-7 text-xs text-muted-foreground sm:flex-row"><p>© 2026 CeoAgent.si. All rights reserved.</p><p>San Francisco • Dubai • London</p></div>
+          <div className="flex flex-col justify-between gap-5 border-t border-border pt-7 text-xs text-muted-foreground sm:flex-row"><p>© 2026 CeoAgent.si. All rights reserved.</p><p>For founders, executives &amp; agencies</p></div>
         </div>
       </footer>
     </div>

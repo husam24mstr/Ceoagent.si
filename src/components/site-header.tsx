@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowUpRight, LockKeyhole } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { ACQUISITION_URL } from "@/lib/brand";
+import { WAITLIST_PATH } from "@/lib/brand";
 import { EnterpriseDialog } from "./enterprise-dialog";
 
 export function SiteHeader() {
@@ -13,8 +13,8 @@ export function SiteHeader() {
         <Link to="/" className="ca-logo shrink-0" aria-label="CeoAgent home">CA</Link>
         <nav aria-label="Main navigation" className="flex min-w-0 items-center justify-end gap-2 sm:gap-4">
           <Button asChild variant="ghost" className="px-2 sm:px-4"><Link to="/pricing">Pricing</Link></Button>
-          <Button variant="ghost" onClick={() => setAccessOpen(true)} className="px-2 sm:px-4"><LockKeyhole className="hidden sm:block" /><span className="sm:hidden">Sign In</span><span className="hidden sm:inline">Client Portal</span></Button>
-          <Button asChild variant="premium" className="h-10 px-3 sm:px-5"><a href={ACQUISITION_URL} target="_blank" rel="noopener noreferrer"><span className="sm:hidden">Acquire</span><span className="hidden sm:inline">Acquire CeoAgent.si</span><ArrowUpRight /></a></Button>
+          <Button variant="ghost" onClick={() => setAccessOpen(true)} className="px-2 sm:px-4"><LockKeyhole className="hidden sm:block" /><span className="sm:hidden">Sign In</span><span className="hidden sm:inline">Sign In</span></Button>
+          <Button asChild variant="premium" className="h-10 px-3 sm:px-5"><a href={WAITLIST_PATH}><span className="sm:hidden">Join</span><span className="hidden sm:inline">Join the waitlist</span><ArrowUpRight /></a></Button>
         </nav>
       </div>
     </header>

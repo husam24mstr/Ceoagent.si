@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://founder-strategy-copilot.lovable.app/sitemap.xml
+Sitemap: https://www.ceoagent.si/sitemap.xml

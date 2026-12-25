@@ -15,7 +15,7 @@ export const Route = createFileRoute("/engines/$slug")({
     const engine = loaderData ? getEngine(loaderData.slug) : undefined;
     const title = engine ? `${engine.title} | CeoAgent.si` : "Engine unavailable | CeoAgent.si";
     const description = engine?.summary ?? "Explore CeoAgent.si Super Intelligence engines.";
-    const url = engine ? `https://founder-strategy-copilot.lovable.app/engines/${engine.slug}` : undefined;
+    const url = engine ? `https://www.ceoagent.si/engines/${engine.slug}` : undefined;
     return { meta: [{ title }, { name: "description", content: description }, { property: "og:title", content: title }, { property: "og:description", content: description }, { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" }, ...(url ? [{ property: "og:url", content: url }] : [{ name: "robots", content: "noindex" }])], links: url ? [{ rel: "canonical", href: url }] : [] };
   },
   component: EnginePage,

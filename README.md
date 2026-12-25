@@ -1,32 +1,41 @@
-#  CeoAgent.si - Premium Digital Asset & SaaS Codebase
+# CeoAgent.si
 
-> **Status:** The premium domain name **CeoAgent.si** and its accompanying production-ready codebase are currently available for acquisition. 
+**Your AI chief of staff.** CeoAgent.si turns your situation and numbers into a decision memo today and a weekly executive brief that keeps priorities, risks, and owners in view.
 
-Welcome to the official repository for the `CeoAgent.si` frontend environment. This repository houses the enterprise-grade, dark-mode landing page designed for a high-end "Super Intelligence" (SI) executive co-pilot and SaaS platform.
+Built for:
 
-##  The Asset Package
-When you acquire **CeoAgent.si**, you are not just buying a highly brandable, category-defining `.si` (Super Intelligence) domain name. You are acquiring a **turnkey brand package**. 
+- **Solo founders & small teams** validating strategy and watching runway
+- **SMB CEOs & executives** who need a clear weekly brief for their leadership team
+- **Agencies & consultants** producing consistent, client-ready memos across accounts
 
-The acquisition includes:
-1. **The Domain Name:** `CeoAgent.si` (Transferable immediately via Dynadot).
-2. **The Codebase:** Full ownership of this responsive, high-performance React/Tailwind codebase.
-3. **The Brand Identity:** The pure-CSS geometric "CA" logo and the complete "Executive Dark Mode" design system.
+Live site: [https://www.ceoagent.si](https://www.ceoagent.si)
 
-##  Tech Stack & Performance
-This front-end is built with modern, scalable technologies, ready to be connected to your backend models:
-- **Framework:** React.js 
-- **Styling:** Tailwind CSS (Custom Dark Mode Configuration)
-- **Animations:** Framer Motion (Smooth, enterprise-grade micro-interactions)
-- **Deployment:** 100% Vercel & Cloudflare Pages ready (Zero-config deployment)
-- **Design:** Fully responsive across Mobile, Tablet, and Desktop using strict Tailwind breakpoints.
+## Status
 
-##  Acquisition & Contact
-This asset is perfect for AI startups, fractional executive services, or enterprise B2B software companies looking for an authoritative brand presence from Day 1.
+Early access. The public site includes illustrative engine demos and an early-access waitlist. Accounts, saved reports, and paid billing are the next MVP milestones — pricing shown on the site ($29/$59/$99 per month) is early-access pricing, and no charge is taken today.
 
-*   **Acquire securely via Dynadot:** [Buy CeoAgent.si Here](https://www.dynadot.com/market/user-listings/ceoagent.si)
-*   **Live Preview:** [https://www.ceoagent.si](https://www.ceoagent.si)
+Waitlist signups are stored in Supabase (`waitlist_signups`, insert-only row-level security) once `supabase/migrations/20261225161000_waitlist_signups.sql` has been applied and the `VITE_SUPABASE_URL` / `VITE_SUPABASE_PUBLISHABLE_KEY` environment variables are configured. If storage is unavailable, the form says so and offers an email fallback instead of claiming success.
 
-For private inquiries, direct offers, or technical questions regarding the codebase transfer, please contact the owner directly:
- **houssamlahrazli16@gmail.com**
+## Tech stack
 
----
+- TanStack Start + React + TypeScript
+- Tailwind CSS (executive dark mode)
+- Framer Motion
+- Supabase (waitlist storage; auth/data planned)
+- Vercel Analytics
+
+## Develop
+
+```bash
+npm install
+npm run dev
+npm test
+npm run build
+npm run lint
+```
+
+Never commit a real `.env` file — environment files are git-ignored; keep secrets in your hosting provider's environment settings.
+
+## Contact
+
+Support and early-access questions: houssamlahrazli16@gmail.com
