@@ -1,38 +1,31 @@
-# Enterprise website updates
-- [x] Update acquisition destination, private contact, and CA header identity.
-- [x] Expand capabilities and add integrations and security sections.
-- [x] Polish premium visuals, sticky navigation, hover states, and enterprise footer.
-- [x] Verify interactions, destinations, text rules, and desktop/mobile layouts.
+# CeoAgent.si SaaS roadmap
 
-# Acquisition upgrades
-- [x] Add interactive SI conversation and confidential offer form.
-- [x] Update sharing metadata, install sitemap, and correct SEO finding.
-- [x] Verify desktop/mobile flows and request republication.
+Direction (2026-12-25): build CeoAgent.si as a SaaS product — not a domain sale — for solo founders/small teams, SMB CEOs/executives, and agencies/consultants. One core workflow: situation/numbers in -> decision memo + weekly executive brief.
 
-# Premium SI visual upgrades
-- [x] Darken acquisition band with glass inputs and gold accents only.
-- [x] Add SI typing effect, cursor glow on capability cards, breathing pulses, floating chat depth.
-- [x] Replace server-rack hero with abstract neural/grid visual.
-- [ ] Publish latest changes (awaiting publication request).
+## Done: prototype
+- [x] Landing page with eight strategic engine demos and illustrative SI terminal
+- [x] Live SI advisor server function behind engine pages
+- [x] Pricing tiers ($29/$59/$99) and Vercel Analytics
+- [x] Tests for routing, engines, pricing, sitemap, and brand
 
-# Interactive engine prototype
-- [x] Upgrade console processing, synthesis, actions, and stable layouts; verify all engines.
-- [x] Fix reported prototype errors and verify engine navigation and simulations.
-- [x] Add eight linked engine pages and themed explanations.
-- [x] Add scenario consoles with staged loading and chart reports.
-- [x] Extend metadata/sitemap and verify tests and desktop/mobile flows.
+## In progress: SaaS repositioning
+- [x] Remove domain-sale/acquisition positioning and Dynadot CTAs
+- [x] Homepage copy for founders, executives, and agencies around one workflow
+- [x] Remove unproven trust claims (forecast accuracy, SOC-2, live enterprise connectors)
+- [x] Point canonical/OG/sitemap/robots at https://www.ceoagent.si
+- [x] Replace mailto offer form with an early-access waitlist (Supabase insert-only storage + migration)
+- [ ] Apply the waitlist migration in Supabase and verify a real signup end to end
+- [ ] Add a proper og:image social card
+- [ ] Remove the tracked `.env` file from the public repo and rotate any real secrets it contained
 
-# Final enterprise upgrades
-- [x] Add shared persistent header, restricted access dialog, and legal footer dialogs.
-- [x] Add acquisition-focused pricing with the specified prices and contact destination.
-- [x] Replace export with native printing and a professional report layout.
-- [x] Refine mobile consoles and themed 404; update metadata.
-- [x] Verify all engine flows, dialogs, printing, pricing, and mobile layouts.
+## Next: MVP
+- [ ] Auth and accounts (Supabase)
+- [ ] Dashboard with saved decision memos and weekly briefs
+- [ ] Usage limits per plan; move AI advisor to an owned provider key
+- [ ] Stripe billing for Starter/Pro; Enterprise as talk-to-us until SSO/connectors ship
 
-# Domain-sale repositioning
-- [ ] Replace the product showcase with a credible CeoAgent.si domain listing and $49,888 asking price.
-- [ ] Remove pricing, client portal, integrations, security claims, engine demos, and engine routes.
-- [ ] Add domain-value, ideal-buyer, sale-process, and globally accurate .si information.
-- [ ] Replace mail draft with a validated, honeypot-protected offer form that stores submissions privately.
-- [ ] Add real privacy and terms pages, update contact identity, SEO, and sitemap.
-- [ ] Verify the form submission, privacy boundaries, routes, and mobile layout.
+## Later: activity & growth
+- [ ] Free tools/templates (runway calculator, decision-memo template) and sample reports
+- [ ] Weekly content for founders, executives, and agencies
+- [ ] Conversion events: signup, demo completion, checkout
+- [ ] Multi-client workspaces for agencies; SSO, audit logs, and data connectors when real

@@ -89,16 +89,16 @@
 .premium-button:hover { background-image: linear-gradient(color-mix(in oklab, var(--foreground) 8%, transparent), color-mix(in oklab, var(--foreground) 2%, transparent)); box-shadow: var(--shadow-button); transform: translateY(-1px); }
 .nav-link { transition: color .2s; }
 .nav-link:hover { color: var(--gold); }
-.acquisition-band { background: var(--background); border-top: 1px solid color-mix(in oklab, var(--gold) 25%, transparent); }
-.acquisition-band .glass-input {
+.waitlist-band { background: var(--background); border-top: 1px solid color-mix(in oklab, var(--gold) 25%, transparent); }
+.waitlist-band .glass-input {
   background: color-mix(in oklab, var(--foreground) 6%, transparent);
   backdrop-filter: blur(16px);
   border: 1px solid var(--border);
   color: var(--foreground);
   transition: border-color .25s, box-shadow .25s;
 }
-.acquisition-band .glass-input:focus { border-color: color-mix(in oklab, var(--gold) 60%, transparent); box-shadow: 0 0 0 3px color-mix(in oklab, var(--gold) 18%, transparent); outline: none; }
-.acquisition-band .glass-input::placeholder { color: var(--muted-foreground); }
+.waitlist-band .glass-input:focus { border-color: color-mix(in oklab, var(--gold) 60%, transparent); box-shadow: 0 0 0 3px color-mix(in oklab, var(--gold) 18%, transparent); outline: none; }
+.waitlist-band .glass-input::placeholder { color: var(--muted-foreground); }
 
 @keyframes breathe { 0%, 100% { transform: scale(1); box-shadow: var(--shadow-button); } 50% { transform: scale(1.02); box-shadow: 0 0 32px -6px color-mix(in oklab, var(--primary) 65%, transparent); } }
 .breathing { animation: breathe 3.2s ease-in-out infinite; }

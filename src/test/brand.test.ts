@@ -1,11 +1,14 @@
 import { describe, expect, it } from "vitest";
-import { ACQUISITION_URL, CONTACT_EMAIL } from "@/lib/brand";
+import { CONTACT_EMAIL, SITE_URL, WAITLIST_PATH } from "@/lib/brand";
 
-describe("Acquisition identity", () => {
-  it("uses the exact requested Dynadot listing", () => {
-    expect(ACQUISITION_URL).toBe("https://www.dynadot.com/market/user-listings/ceoagent.si");
+describe("Brand identity", () => {
+  it("uses the live CeoAgent.si origin", () => {
+    expect(SITE_URL).toBe("https://www.ceoagent.si");
   });
-  it("uses the owner's private inquiry destination", () => {
+  it("sends early-access CTAs to the waitlist", () => {
+    expect(WAITLIST_PATH).toBe("/#waitlist");
+  });
+  it("keeps a support contact email", () => {
     expect(CONTACT_EMAIL).toBe("houssamlahrazli16@gmail.com");
   });
 });

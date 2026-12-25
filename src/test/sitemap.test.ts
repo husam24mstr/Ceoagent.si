@@ -11,8 +11,8 @@ describe("Public sitemap", () => {
     expect(sitemapStaticPaths(router)).toEqual(["/", "/pricing", ...engines.map(engine => `/engines/${engine.slug}`)].sort());
   });
   it("uses the published origin without fabricated modification dates", () => {
-    const xml = sitemapXML("https://founder-strategy-copilot.lovable.app", [{ path: "/" }]);
-    expect(xml).toContain("<loc>https://founder-strategy-copilot.lovable.app/</loc>");
+    const xml = sitemapXML("https://www.ceoagent.si", [{ path: "/" }]);
+    expect(xml).toContain("<loc>https://www.ceoagent.si/</loc>");
     expect(xml).not.toContain("<lastmod>");
   });
 });
