@@ -18,11 +18,14 @@ Direction (2026-12-25): build CeoAgent.si as a SaaS product — not a domain sal
 - [ ] Add a proper og:image social card
 - [ ] Remove the tracked `.env` file from the public repo and rotate any real secrets it contained
 
-## Next: MVP
-- [ ] Auth and accounts (Supabase)
-- [ ] Dashboard with saved decision memos and weekly briefs
-- [ ] Usage limits per plan; move AI advisor to an owned provider key
-- [ ] Stripe billing for Starter/Pro; Enterprise as talk-to-us until SSO/connectors ship
+## MVP: real agent (branch `real-agent-mvp`)
+- [x] Public `/try`: one free decision memo, copy/download Markdown
+- [x] Auth and accounts (Supabase email/password), `/app` dashboard with saved reports
+- [x] Usage limits per plan (free 3, Starter 30, Pro 150, Enterprise 500 memos/month)
+- [x] AI advisor on our own OpenAI key (no Lovable gateway at runtime)
+- [x] Stripe Checkout + signed webhook for Starter/Pro/Enterprise
+- [ ] Apply migrations + set Vercel env vars + Stripe products/webhook (see README checklist), then verify end to end
+- [ ] Weekly executive brief delivery
 
 ## Later: activity & growth
 - [ ] Free tools/templates (runway calculator, decision-memo template) and sample reports
