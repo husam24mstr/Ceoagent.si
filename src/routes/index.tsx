@@ -272,13 +272,13 @@ function Index() {
         <div className="hero-shade absolute inset-0 -z-10" />
         <div className="mx-auto max-w-6xl px-6 py-20 sm:py-24">
           <motion.div {...fadeUp} className="max-w-2xl">
-            <span className="flex items-center gap-3 text-xs font-medium uppercase text-gold"><span className="h-px w-8 bg-gold" /> AI chief of staff · Early access</span>
+            <span className="flex items-center gap-3 text-xs font-medium uppercase text-gold"><span className="h-px w-8 bg-gold" /> AI chief of staff · Try it free</span>
             <h1 className="mt-7 text-6xl font-semibold leading-none sm:text-7xl">CeoAgent<span className="text-gold">.si</span></h1>
             <h2 className="mt-7 max-w-xl text-3xl font-medium leading-tight sm:text-4xl">Your situation in. A decision memo out.</h2>
             <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground sm:text-lg">CeoAgent.si is an AI chief of staff for solo founders, SMB executives, and agencies. Share your numbers and the decision you face — get a clear memo today and a weekly executive brief that keeps you ahead of it.</p>
             <div className="mt-9 flex flex-wrap gap-3">
-              <Button asChild variant="premium" className="breathing h-12 px-6"><a href="#capabilities">Try the demo <ArrowRight /></a></Button>
-              <Button asChild variant="glass" className="h-12 px-6"><a href="#waitlist">Join the waitlist <ArrowUpRight /></a></Button>
+              <Button asChild variant="premium" className="breathing h-12 px-6"><Link to="/try">Try the agent free <ArrowRight /></Link></Button>
+              <Button asChild variant="glass" className="h-12 px-6"><Link to="/pricing">See pricing <ArrowUpRight /></Link></Button>
             </div>
             <div className="mt-14 flex flex-wrap gap-x-8 gap-y-4 border-t border-border pt-6 text-xs text-muted-foreground"><span>For founders &amp; small teams</span><span>For SMB CEOs &amp; executives</span><span>For agencies &amp; consultants</span></div>
           </motion.div>
@@ -346,9 +346,9 @@ function Index() {
       <section id="waitlist" className="waitlist-band px-6 py-20 sm:py-24">
         <motion.div {...fadeUp} className="mx-auto max-w-5xl text-center">
           <Gem className="mx-auto h-8 w-8 text-gold icon-pulse" />
-          <p className="mt-6 text-xs font-semibold uppercase text-muted-foreground">Early access</p>
+          <p className="mt-6 text-xs font-semibold uppercase text-muted-foreground">Stay in the loop</p>
           <h2 className="mt-4 text-3xl font-semibold leading-tight sm:text-5xl">Be first to put <span className="text-gold">CeoAgent.si</span> to work.</h2>
-          <p className="mx-auto mt-5 max-w-2xl text-muted-foreground">Accounts are opening in stages for founders, executives, and agencies. Join the waitlist, try the demo, and see <a className="text-gold underline-offset-4 hover:underline" href="/pricing">early-access pricing</a>.</p>
+          <p className="mx-auto mt-5 max-w-2xl text-muted-foreground">The agent is live: try a memo free, create an account to save reports, and see <a className="text-gold underline-offset-4 hover:underline" href="/pricing">pricing</a>. Prefer updates first? Join the list.</p>
           <div className="mx-auto max-w-2xl"><WaitlistForm /></div>
         </motion.div>
       </section>
@@ -358,7 +358,7 @@ function Index() {
           <div className="grid gap-12 pb-16 md:grid-cols-[2fr_1fr_1fr_1fr]">
             <div><Logo /><p className="mt-5 text-xl font-semibold">CeoAgent.si</p><p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">Your AI chief of staff.<br />Decision memos and weekly briefs.</p><a href={CONTACT} className="mt-6 inline-flex items-center gap-2 text-sm text-gold"><Mail className="h-4 w-4" /> Support <ArrowUpRight className="h-3 w-3" /></a></div>
             <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Platform</h3><nav aria-label="Platform" className="mt-6 flex flex-col gap-4 text-sm"><a className="nav-link" href="#capabilities">Capabilities</a><a className="nav-link" href="#audiences">Who it is for</a><a className="nav-link" href="#about">How It Works</a><a className="nav-link" href="#security">Trust &amp; Privacy</a></nav></div>
-            <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Company</h3><nav aria-label="Company" className="mt-6 flex flex-col gap-4 text-sm"><a className="nav-link" href="#waitlist">Join the waitlist</a><a className="nav-link" href="/pricing">Pricing</a></nav></div>
+            <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Company</h3><nav aria-label="Company" className="mt-6 flex flex-col gap-4 text-sm"><a className="nav-link" href="/try">Try the agent free</a><a className="nav-link" href="/pricing">Pricing</a><a className="nav-link" href="#waitlist">Join the list</a></nav></div>
             <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Trust & Legal</h3><nav aria-label="Trust and legal" className="mt-6 flex flex-col gap-4 text-sm"><LegalLinks /><a href="#security" className="nav-link">Security</a></nav></div>
           </div>
           <div className="flex flex-col justify-between gap-5 border-t border-border pt-7 text-xs text-muted-foreground sm:flex-row"><p>© 2026 CeoAgent.si. All rights reserved.</p><p>For founders, executives &amp; agencies</p></div>

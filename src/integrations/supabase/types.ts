@@ -14,7 +14,24 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      agent_reports: {
+        Row: { id: string; user_id: string; title: string; mode: string; audience: string; horizon: string; input: Json; memo: Json; created_at: string; updated_at: string }
+        Insert: { id?: string; user_id: string; title: string; mode: string; audience: string; horizon: string; input: Json; memo: Json; created_at?: string; updated_at?: string }
+        Update: { id?: string; user_id?: string; title?: string; mode?: string; audience?: string; horizon?: string; input?: Json; memo?: Json; created_at?: string; updated_at?: string }
+        Relationships: []
+      }
+      subscriptions: {
+        Row: { user_id: string; plan: string; status: string; stripe_customer_id: string | null; stripe_subscription_id: string | null; current_period_end: string | null; created_at: string; updated_at: string }
+        Insert: { user_id: string; plan?: string; status?: string; stripe_customer_id?: string | null; stripe_subscription_id?: string | null; current_period_end?: string | null; created_at?: string; updated_at?: string }
+        Update: { user_id?: string; plan?: string; status?: string; stripe_customer_id?: string | null; stripe_subscription_id?: string | null; current_period_end?: string | null; created_at?: string; updated_at?: string }
+        Relationships: []
+      }
+      waitlist_signups: {
+        Row: { id: string; name: string; email: string; audience: string; source: string; created_at: string }
+        Insert: { id?: string; name: string; email: string; audience: string; source?: string; created_at?: string }
+        Update: { id?: string; name?: string; email?: string; audience?: string; source?: string; created_at?: string }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never

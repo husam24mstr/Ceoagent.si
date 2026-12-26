@@ -8,11 +8,15 @@ import { engines } from "@/lib/engines";
 // Match routes without running loaders or rendering: loaders may need a server or
 // network the test run lacks, and jsdom never loads the stylesheets React waits on.
 describe("App routing", () => {
+  it.each(["/try", "/login", "/signup", "/app"])("matches the %s page", (path) => {
+    const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
+    expect(router.matchRoutes(path).at(-1)?.routeId).toBe(path);
+  });
   it("matches the pricing page", () => {
     const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
     expect(router.matchRoutes("/pricing").at(-1)?.routeId).toBe("/pricing");
   });
-  it.each(engines)("matches the dynamic page for $slug", engine => {
+  it.each(engines)("matches the dynamic page for $slug", (engine) => {
     const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
     expect(router.matchRoutes(`/engines/${engine.slug}`).at(-1)?.routeId).toBe("/engines/$slug");
   });
