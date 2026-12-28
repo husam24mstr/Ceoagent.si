@@ -5,6 +5,7 @@ import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { MemoForm } from "@/components/memo-form";
 import { MemoResult } from "@/components/memo-result";
+import { SampleMemoPreview } from "@/components/sample-memo";
 import type { DecisionMemo, MemoInput } from "@/lib/agent";
 import { generateMemo } from "@/lib/agent.functions";
 
@@ -14,13 +15,13 @@ export const Route = createFileRoute("/try")({
   staticData: { sitemap: true },
   head: () => ({
     meta: [
-      { title: "Try the agent free | CeoAgent.si" },
+      { title: "Try the demo — decision memo agent | CeoAgent.si" },
       {
         name: "description",
         content:
-          "Give CeoAgent.si a real decision and your numbers, and get a structured decision memo free — verdict, 7/30/90-day actions, risks, and metrics.",
+          "Try the CeoAgent.si demo free: describe a decision, add your numbers, and get a structured decision memo — verdict, 7/30/90-day actions, risks, and metrics. Full product and plans coming soon.",
       },
-      { property: "og:title", content: "Try the agent free | CeoAgent.si" },
+      { property: "og:title", content: "Try the demo — decision memo agent | CeoAgent.si" },
       { property: "og:url", content: "https://www.ceoagent.si/try" },
     ],
     links: [{ rel: "canonical", href: "https://www.ceoagent.si/try" }],
@@ -33,6 +34,7 @@ function TryPage() {
   const [memo, setMemo] = useState<DecisionMemo | null>(null);
   const [lastInput, setLastInput] = useState<MemoInput | undefined>(undefined);
   const [trialUsed, setTrialUsed] = useState(false);
+  const [generationError, setGenerationError] = useState("");
 
   useEffect(() => {
     try {
@@ -43,8 +45,12 @@ function TryPage() {
   }, []);
 
   async function generate(input: MemoInput) {
+    setGenerationError("");
     const result = await run({ data: input });
-    if (!result.ok) return { ok: false, error: result.error };
+    if (!result.ok) {
+      setGenerationError(result.error);
+      return { ok: false, error: result.error };
+    }
     setMemo(result.memo);
     setLastInput(input);
     setTrialUsed(true);
@@ -58,12 +64,16 @@ function TryPage() {
 
   return (
     <main className="mx-auto max-w-4xl px-6 pb-20 pt-14 sm:pt-20">
-      <p className="text-xs font-semibold uppercase text-primary">Free trial · no account needed</p>
-      <h1 className="mt-4 text-4xl font-semibold sm:text-5xl">Put the agent to work.</h1>
+      <p className="text-xs font-semibold uppercase text-primary">
+        Free demo · no account needed · full product &amp; plans coming soon
+      </p>
+      <h1 className="mt-4 text-4xl font-semibold sm:text-5xl">
+        Try the demo: put the agent to work.
+      </h1>
       <p className="mt-5 max-w-2xl text-lg text-muted-foreground">
         Describe a real decision, add your numbers, and CeoAgent.si returns a decision memo:
-        verdict, why, actions for the next 7/30/90 days, risks, and metrics to watch. Your first
-        memo is free.
+        verdict, why, actions for the next 7/30/90 days, risks, and metrics to watch. Start from a
+        sample prompt below, or bring your own decision. Your first memo is free.
       </p>
 
       <div className="mt-10">
@@ -71,8 +81,8 @@ function TryPage() {
           <section className="rounded-lg border border-primary/40 bg-surface p-6 sm:p-8">
             <h2 className="text-2xl font-semibold">You have used your free memo.</h2>
             <p className="mt-3 max-w-xl text-muted-foreground">
-              Create a free account to run the agent again, save your reports, and upgrade when you
-              need more memos each month.
+              Create a free account to run the agent again and save your reports. Full product and
+              plans are coming soon — join the waitlist to hear when they open.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Button asChild variant="premium" className="h-12 px-6">
@@ -81,7 +91,7 @@ function TryPage() {
                 </Link>
               </Button>
               <Button asChild variant="glass" className="h-12 px-6">
-                <Link to="/pricing">See pricing</Link>
+                <a href="/#waitlist">Join the waitlist</a>
               </Button>
             </div>
           </section>
@@ -90,14 +100,44 @@ function TryPage() {
         )}
       </div>
 
+      {generationError && !memo && (
+        <section
+          role="alert"
+          className="mt-10 rounded-lg border border-gold/50 bg-surface p-6 sm:p-8"
+        >
+          <h2 className="text-xl font-semibold">The live demo could not generate just now.</h2>
+          <p className="mt-3 max-w-xl text-muted-foreground">
+            That is on our side, not your input — live generation is temporarily unavailable while
+            we finish launching. Please try again later, or join the waitlist and we will tell you
+            when the full product opens. Meanwhile, the sample memo below shows exactly what the
+            agent produces.
+          </p>
+          <p className="mt-3 text-xs text-muted-foreground">Detail: {generationError}</p>
+        </section>
+      )}
+
+      {!memo && (
+        <section aria-labelledby="sample-memo-title" className="mt-14">
+          <h2 id="sample-memo-title" className="text-2xl font-semibold">
+            See what you get
+          </h2>
+          <p className="mt-3 max-w-2xl text-muted-foreground">
+            This sample shows the memo format the demo returns for a real decision.
+          </p>
+          <div className="mt-8">
+            <SampleMemoPreview />
+          </div>
+        </section>
+      )}
+
       {memo && (
         <div className="mt-10 flex flex-col gap-6">
           <MemoResult memo={memo} input={lastInput} />
           <section className="rounded-lg border border-border bg-surface p-6 text-center sm:p-8">
             <h2 className="text-2xl font-semibold">Want this for every decision?</h2>
             <p className="mx-auto mt-3 max-w-xl text-muted-foreground">
-              Create a free account to save reports and run more memos — free accounts include 3
-              memos a month, paid plans go up to 500.
+              Create a free account to save reports and run more memos. Full product and plans are
+              coming soon — join the waitlist to be first in.
             </p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
               <Button asChild variant="premium" className="h-12 px-6">
@@ -106,7 +146,7 @@ function TryPage() {
                 </Link>
               </Button>
               <Button asChild variant="glass" className="h-12 px-6">
-                <Link to="/pricing">See pricing</Link>
+                <a href="/#waitlist">Join the waitlist</a>
               </Button>
             </div>
           </section>

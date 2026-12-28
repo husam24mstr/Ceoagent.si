@@ -13,16 +13,19 @@ export function SiteHeader() {
           aria-label="Main navigation"
           className="flex min-w-0 items-center justify-end gap-2 sm:gap-4"
         >
-          <Button asChild variant="ghost" className="px-2 sm:px-4">
-            <Link to="/pricing">Pricing</Link>
+          <Button asChild variant="ghost" className="hidden px-2 sm:inline-flex sm:px-4">
+            <a href="/#how-it-works">How it works</a>
+          </Button>
+          <Button asChild variant="ghost" className="hidden px-2 md:inline-flex md:px-4">
+            <a href="/#sample-memo">Sample memo</a>
           </Button>
           <Button asChild variant="ghost" className="px-2 sm:px-4">
             <Link to="/login">Sign in</Link>
           </Button>
           <Button asChild variant="premium" className="h-10 px-3 sm:px-5">
             <Link to="/try">
-              <span className="sm:hidden">Try free</span>
-              <span className="hidden sm:inline">Try the agent free</span>
+              <span className="sm:hidden">Try demo</span>
+              <span className="hidden sm:inline">Try the demo</span>
               <ArrowUpRight />
             </Link>
           </Button>
