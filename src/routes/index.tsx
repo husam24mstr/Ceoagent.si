@@ -30,6 +30,7 @@ import { Button } from "@/components/ui/button";
 import { CONTACT_EMAIL } from "@/lib/brand";
 import { SIChatDemo } from "@/components/si-chat-demo";
 import { WaitlistForm } from "@/components/waitlist-form";
+import { SampleMemoPreview } from "@/components/sample-memo";
 import { engines } from "@/lib/engines";
 import { LegalLinks } from "@/components/legal-links";
 
@@ -61,25 +62,25 @@ export const Route = createFileRoute("/")({
   staticData: { sitemap: true },
   head: () => ({
     meta: [
-      { title: "CeoAgent.si | Your AI chief of staff" },
+      { title: "CeoAgent.si — Try the decision memo demo" },
       {
         name: "description",
         content:
-          "CeoAgent.si turns your situation and numbers into a decision memo and weekly executive brief for founders, executives, and agencies.",
+          "Try the CeoAgent.si demo: describe a decision, add your numbers, and get a structured decision memo — verdict, 7/30/90-day actions, risks, and metrics. Full product and plans coming soon.",
       },
-      { property: "og:title", content: "CeoAgent.si | Your AI chief of staff" },
+      { property: "og:title", content: "CeoAgent.si — Try the decision memo demo" },
       {
         property: "og:description",
         content:
-          "CeoAgent.si turns your situation and numbers into a decision memo and weekly executive brief for founders, executives, and agencies.",
+          "Try the CeoAgent.si demo: describe a decision, add your numbers, and get a structured decision memo — verdict, 7/30/90-day actions, risks, and metrics. Full product and plans coming soon.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:site_name", content: "CeoAgent.si" },
       { property: "og:url", content: "https://www.ceoagent.si/" },
       { property: "og:locale", content: "en_US" },
-      { name: "twitter:title", content: "CeoAgent.si | Your AI chief of staff" },
-      { name: "twitter:description", content: "CeoAgent.si turns your situation and numbers into a decision memo and weekly executive brief for founders, executives, and agencies." },
+      { name: "twitter:title", content: "CeoAgent.si — Try the decision memo demo" },
+      { name: "twitter:description", content: "Try the CeoAgent.si demo: describe a decision, add your numbers, and get a structured decision memo — verdict, 7/30/90-day actions, risks, and metrics. Full product and plans coming soon." },
       { name: "robots", content: "index, follow" },
     ],
     links: [{ rel: "canonical", href: "https://www.ceoagent.si/" }],
@@ -164,7 +165,7 @@ const steps = [
     icon: ArrowUpRight,
     step: "03",
     title: "Decision memo + brief",
-    text: "Get a decision memo now and a weekly executive brief that keeps priorities, risks, and owners in view.",
+    text: "Get a structured memo: verdict, why, actions for the next 7/30/90 days, risks, and metrics to watch.",
   },
 ];
 
@@ -272,13 +273,13 @@ function Index() {
         <div className="hero-shade absolute inset-0 -z-10" />
         <div className="mx-auto max-w-6xl px-6 py-20 sm:py-24">
           <motion.div {...fadeUp} className="max-w-2xl">
-            <span className="flex items-center gap-3 text-xs font-medium uppercase text-gold"><span className="h-px w-8 bg-gold" /> AI chief of staff · Try it free</span>
-            <h1 className="mt-7 text-6xl font-semibold leading-none sm:text-7xl">CeoAgent<span className="text-gold">.si</span></h1>
-            <h2 className="mt-7 max-w-xl text-3xl font-medium leading-tight sm:text-4xl">Your situation in. A decision memo out.</h2>
-            <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground sm:text-lg">CeoAgent.si is an AI chief of staff for solo founders, SMB executives, and agencies. Share your numbers and the decision you face — get a clear memo today and a weekly executive brief that keeps you ahead of it.</p>
+            <span className="inline-flex items-center gap-2 rounded-full border border-gold/60 bg-gold/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-gold shadow-glow"><Gem className="h-3.5 w-3.5 icon-pulse" /> Coming Soon · Full product &amp; plans — demo available today</span>
+            <h1 className="mt-7 max-w-2xl text-5xl font-semibold leading-tight sm:text-6xl">A decision agent for founders, executives &amp; agencies.</h1>
+            <h2 className="mt-6 max-w-xl text-2xl font-medium leading-tight text-gold sm:text-3xl">Your situation in. A decision memo out.</h2>
+            <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground sm:text-lg">Describe a decision you face, add your numbers, and CeoAgent.si returns a structured decision memo: a clear verdict, why, actions for the next 7/30/90 days, risks, and metrics to watch. Try the demo free — no account needed.</p>
             <div className="mt-9 flex flex-wrap gap-3">
-              <Button asChild variant="premium" className="breathing h-12 px-6"><Link to="/try">Try the agent free <ArrowRight /></Link></Button>
-              <Button asChild variant="glass" className="h-12 px-6"><Link to="/pricing">See pricing <ArrowUpRight /></Link></Button>
+              <Button asChild variant="premium" className="breathing h-12 px-6"><Link to="/try">Try the demo <ArrowRight /></Link></Button>
+              <Button asChild variant="glass" className="h-12 px-6"><a href="#sample-memo">See a sample memo <ArrowUpRight /></a></Button>
             </div>
             <div className="mt-14 flex flex-wrap gap-x-8 gap-y-4 border-t border-border pt-6 text-xs text-muted-foreground"><span>For founders &amp; small teams</span><span>For SMB CEOs &amp; executives</span><span>For agencies &amp; consultants</span></div>
           </motion.div>
@@ -293,31 +294,18 @@ function Index() {
         </div>
       </section>
 
-      {/* Capabilities */}
-      <SIChatDemo />
-      <Capabilities />
-
       {/* How it works */}
-      <section id="about" className="border-t border-border px-6 py-24">
+      <section id="how-it-works" className="border-b border-border px-6 py-20">
         <div className="mx-auto max-w-6xl">
           <motion.div {...fadeUp} className="max-w-2xl">
-            <span className="text-xs font-semibold uppercase  text-gold">How It Works</span>
-            <h2 className="mt-3 text-3xl font-bold  sm:text-4xl">
-              From your numbers to a decision you can defend.
-            </h2>
+            <span className="text-xs font-semibold uppercase text-gold">How it works</span>
+            <h2 className="mt-3 text-3xl font-bold sm:text-4xl">From your numbers to a decision you can defend.</h2>
           </motion.div>
           <div className="mt-12 grid gap-6 md:grid-cols-3">
             {steps.map(({ icon: Icon, step, title, text }, i) => (
-              <motion.div
-                key={title}
-                {...fadeUp}
-                transition={{ ...fadeUp.transition, delay: i * 0.15 }}
-                className="glass group relative rounded-lg p-8 transition duration-300 hover:-translate-y-1 hover:border-primary/40"
-              >
-                <span className="text-gradient text-sm font-bold ">{step}</span>
-                <div className="mt-4 flex h-12 w-12 items-center justify-center rounded-lg bg-primary/15 text-primary transition group-hover:glow">
-                  <Icon className="h-6 w-6" />
-                </div>
+              <motion.div key={title} {...fadeUp} transition={{ ...fadeUp.transition, delay: i * 0.15 }} className="glass group relative rounded-lg p-8 transition duration-300 hover:-translate-y-1 hover:border-primary/40">
+                <span className="text-gradient text-sm font-bold">{step}</span>
+                <div className="mt-4 flex h-12 w-12 items-center justify-center rounded-lg bg-primary/15 text-primary transition group-hover:glow"><Icon className="h-6 w-6" /></div>
                 <h3 className="mt-6 text-xl font-semibold">{title}</h3>
                 <p className="mt-3 text-muted-foreground">{text}</p>
               </motion.div>
@@ -325,6 +313,25 @@ function Index() {
           </div>
         </div>
       </section>
+
+      {/* Sample memo */}
+      <section id="sample-memo" className="border-b border-border bg-surface px-6 py-20">
+        <div className="mx-auto max-w-4xl">
+          <motion.div {...fadeUp} className="max-w-2xl">
+            <span className="text-xs font-semibold uppercase text-gold">See the output</span>
+            <h2 className="mt-3 text-3xl font-bold sm:text-4xl">This is what the agent gives you.</h2>
+            <p className="mt-4 text-muted-foreground">A real decision in, a structured memo out — verdict first, then the actions, risks, and metrics behind it.</p>
+          </motion.div>
+          <motion.div {...fadeUp} className="mt-10"><SampleMemoPreview /></motion.div>
+          <div className="mt-10 text-center">
+            <Button asChild variant="premium" className="breathing h-12 px-6"><Link to="/try">Try the demo with your decision <ArrowRight /></Link></Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Capabilities */}
+      <SIChatDemo />
+      <Capabilities />
 
       <section id="security" className="border-y border-border bg-surface px-6 py-20">
         <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[1.15fr_1fr]">
@@ -343,22 +350,53 @@ function Index() {
         </div>
       </section>
 
+      <section id="coming-soon" className="border-b border-border px-6 py-20">
+        <motion.div {...fadeUp} className="relative mx-auto max-w-5xl overflow-hidden rounded-xl border-2 border-gold/60 bg-card p-8 text-center shadow-glow sm:p-14">
+          <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-gold/15 blur-3xl" />
+          <div className="relative">
+            <Gem className="mx-auto h-9 w-9 text-gold icon-pulse" />
+            <p className="mt-6 text-xs font-semibold uppercase tracking-widest text-gold">Coming Soon</p>
+            <h2 className="mt-4 text-3xl font-semibold leading-tight sm:text-5xl">The full product &amp; plans are coming soon.</h2>
+            <p className="mx-auto mt-5 max-w-2xl text-muted-foreground">Accounts, saved reports, and subscription plans are on the way. The demo is live today — try it with a real decision, then join the waitlist to be first in when the full product opens.</p>
+            <div className="mt-9 flex flex-wrap justify-center gap-3">
+              <Button asChild variant="premium" className="breathing h-12 px-6"><Link to="/try">Try the demo today <ArrowRight /></Link></Button>
+              <Button asChild variant="gold" className="h-12 px-6"><a href="#waitlist">Join the waitlist</a></Button>
+            </div>
+          </div>
+        </motion.div>
+      </section>
+
       <section id="waitlist" className="waitlist-band px-6 py-20 sm:py-24">
         <motion.div {...fadeUp} className="mx-auto max-w-5xl text-center">
           <Gem className="mx-auto h-8 w-8 text-gold icon-pulse" />
           <p className="mt-6 text-xs font-semibold uppercase text-muted-foreground">Stay in the loop</p>
           <h2 className="mt-4 text-3xl font-semibold leading-tight sm:text-5xl">Be first to put <span className="text-gold">CeoAgent.si</span> to work.</h2>
-          <p className="mx-auto mt-5 max-w-2xl text-muted-foreground">The agent is live: try a memo free, create an account to save reports, and see <a className="text-gold underline-offset-4 hover:underline" href="/pricing">pricing</a>. Prefer updates first? Join the list.</p>
+          <p className="mx-auto mt-5 max-w-2xl text-muted-foreground">The demo is live today. Join the list and we will tell you when the full product and plans open.</p>
           <div className="mx-auto max-w-2xl"><WaitlistForm /></div>
         </motion.div>
+      </section>
+
+      <section aria-label="Domain for sale" className="border-t border-border px-6 py-10">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 rounded-lg border border-gold/40 bg-surface px-6 py-5">
+          <p className="text-sm text-muted-foreground">
+            <span className="font-semibold text-gold">Domain for sale:</span>{" "}
+            <span className="font-medium text-foreground">CeoAgent.si</span> is available for
+            acquisition.
+          </p>
+          <Button asChild variant="gold" className="h-10 px-5">
+            <a href={`${CONTACT}?subject=${encodeURIComponent("Offer for CeoAgent.si domain")}`}>
+              Make an offer <ArrowUpRight />
+            </a>
+          </Button>
+        </div>
       </section>
 
       <footer className="px-6 pb-8 pt-20">
         <div className="mx-auto max-w-6xl">
           <div className="grid gap-12 pb-16 md:grid-cols-[2fr_1fr_1fr_1fr]">
             <div><Logo /><p className="mt-5 text-xl font-semibold">CeoAgent.si</p><p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">Your AI chief of staff.<br />Decision memos and weekly briefs.</p><a href={CONTACT} className="mt-6 inline-flex items-center gap-2 text-sm text-gold"><Mail className="h-4 w-4" /> Support <ArrowUpRight className="h-3 w-3" /></a></div>
-            <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Platform</h3><nav aria-label="Platform" className="mt-6 flex flex-col gap-4 text-sm"><a className="nav-link" href="#capabilities">Capabilities</a><a className="nav-link" href="#audiences">Who it is for</a><a className="nav-link" href="#about">How It Works</a><a className="nav-link" href="#security">Trust &amp; Privacy</a></nav></div>
-            <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Company</h3><nav aria-label="Company" className="mt-6 flex flex-col gap-4 text-sm"><a className="nav-link" href="/try">Try the agent free</a><a className="nav-link" href="/pricing">Pricing</a><a className="nav-link" href="#waitlist">Join the list</a></nav></div>
+            <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Platform</h3><nav aria-label="Platform" className="mt-6 flex flex-col gap-4 text-sm"><a className="nav-link" href="#capabilities">Capabilities</a><a className="nav-link" href="#audiences">Who it is for</a><a className="nav-link" href="#how-it-works">How It Works</a><a className="nav-link" href="#security">Trust &amp; Privacy</a></nav></div>
+            <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Company</h3><nav aria-label="Company" className="mt-6 flex flex-col gap-4 text-sm"><a className="nav-link" href="/try">Try the demo</a><a className="nav-link" href="#sample-memo">Sample memo</a><a className="nav-link" href="#waitlist">Join the list</a><a className="nav-link" href={`${CONTACT}?subject=${encodeURIComponent("Offer for CeoAgent.si domain")}`}>Domain for sale — make an offer</a></nav></div>
             <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Trust & Legal</h3><nav aria-label="Trust and legal" className="mt-6 flex flex-col gap-4 text-sm"><LegalLinks /><a href="#security" className="nav-link">Security</a></nav></div>
           </div>
           <div className="flex flex-col justify-between gap-5 border-t border-border pt-7 text-xs text-muted-foreground sm:flex-row"><p>© 2026 CeoAgent.si. All rights reserved.</p><p>For founders, executives &amp; agencies</p></div>

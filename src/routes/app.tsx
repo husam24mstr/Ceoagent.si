@@ -173,7 +173,7 @@ function AppPage() {
         </div>
         <div className="flex gap-2">
           <Button asChild variant="glass">
-            <Link to="/pricing">Upgrade</Link>
+            <a href="/#waitlist">Plans coming soon</a>
           </Button>
           <Button variant="ghost" onClick={signOut}>
             Sign out
