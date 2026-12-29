@@ -22,7 +22,7 @@ describe("SEO / traffic pages", () => {
     expect(view).toContain("Try the demo");
     expect(view).toContain("Join the waitlist");
     expect(view).toContain("Coming Soon");
-    expect(view).toContain("Domain for sale");
+    expect(view).toContain("SiteFooter");
     expect(view).toContain('track("demo_cta_click"');
   });
 
@@ -68,7 +68,7 @@ describe("SEO / traffic pages", () => {
     expect(decisionMemoTemplateText).toContain("VERDICT");
     expect(decisionMemoTemplateText).toContain("90 days");
     expect(existsSync(join(process.cwd(), "public/og-image.svg"))).toBe(true);
-    const home = source("src/routes/index.tsx");
+    const home = source("src/routes/index.tsx") + source("src/components/site-footer.tsx");
     for (const href of [
       "/decision-memo",
       "/decision-memo-template",

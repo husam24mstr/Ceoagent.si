@@ -27,15 +27,15 @@
   --radius: 0.5rem;
   --background: oklch(0.14 0.005 260);
   --foreground: oklch(0.97 0.005 260);
-  --card: oklch(0.22 0.007 260 / 65%);
+  --card: oklch(0.23 0.007 260 / 82%);
   --surface: oklch(0.17 0.005 260);
   --accent: oklch(0.25 0.01 260);
   --primary: oklch(0.65 0.2 255);
   --primary-foreground: oklch(0.99 0 0);
   --gold: oklch(0.8 0.12 85);
   --gold-foreground: oklch(0.18 0.02 80);
-  --muted-foreground: oklch(0.75 0.01 260);
-  --border: oklch(1 0 0 / 9%);
+  --muted-foreground: oklch(0.83 0.01 260);
+  --border: oklch(1 0 0 / 18%);
   --gradient-gold: linear-gradient(90deg, oklch(0.72 0.12 75), oklch(0.86 0.1 90), oklch(0.72 0.12 75));
   --gradient-text: linear-gradient(120deg, var(--foreground) 30%, var(--primary) 70%, var(--gold));
   --shadow-glow: 0 8px 30px -16px color-mix(in oklab, var(--primary) 40%, transparent);
@@ -88,23 +88,25 @@
 .premium-button { backdrop-filter: blur(16px); transition: background-color .25s, border-color .25s, box-shadow .25s, transform .25s; }
 .premium-button:hover { background-image: linear-gradient(color-mix(in oklab, var(--foreground) 8%, transparent), color-mix(in oklab, var(--foreground) 2%, transparent)); box-shadow: var(--shadow-button); transform: translateY(-1px); }
 .nav-link { transition: color .2s; }
-.nav-link:hover { color: var(--gold); }
-.waitlist-band { background: var(--background); border-top: 1px solid color-mix(in oklab, var(--gold) 25%, transparent); }
-.waitlist-band .glass-input {
-  background: color-mix(in oklab, var(--foreground) 6%, transparent);
-  backdrop-filter: blur(16px);
-  border: 1px solid var(--border);
+.nav-link:hover { color: var(--primary); }
+.waitlist-band { background: var(--background); border-top: 1px solid var(--border); }
+/* Visible fields everywhere (waitlist on home/agent-hub, auth, demo) */
+.glass-input {
+  background: var(--surface);
+  border: 1px solid color-mix(in oklab, var(--foreground) 32%, transparent);
   color: var(--foreground);
+  color-scheme: dark;
   transition: border-color .25s, box-shadow .25s;
 }
-.waitlist-band .glass-input:focus { border-color: color-mix(in oklab, var(--gold) 60%, transparent); box-shadow: 0 0 0 3px color-mix(in oklab, var(--gold) 18%, transparent); outline: none; }
-.waitlist-band .glass-input::placeholder { color: var(--muted-foreground); }
+.glass-input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px color-mix(in oklab, var(--primary) 25%, transparent); outline: none; }
+.glass-input::placeholder { color: var(--muted-foreground); }
+.ca-mark { display:inline-flex; align-items:center; justify-content:center; width:2rem; height:2rem; border-radius:.5rem; background:var(--primary); color:var(--primary-foreground); font-weight:800; font-size:.8rem; letter-spacing:.02em; transform:skew(-7deg); flex-shrink:0; }
 
 @keyframes breathe { 0%, 100% { transform: scale(1); box-shadow: var(--shadow-button); } 50% { transform: scale(1.02); box-shadow: 0 0 32px -6px color-mix(in oklab, var(--primary) 65%, transparent); } }
 .breathing { animation: breathe 3.2s ease-in-out infinite; }
 @keyframes float-depth { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
 .float-depth { animation: float-depth 7s ease-in-out infinite; }
-@keyframes icon-pulse { 0%, 100% { opacity: 1; filter: drop-shadow(0 0 0 transparent); } 50% { opacity: .8; filter: drop-shadow(0 0 10px color-mix(in oklab, var(--gold) 55%, transparent)); } }
+@keyframes icon-pulse { 0%, 100% { opacity: 1; filter: drop-shadow(0 0 0 transparent); } 50% { opacity: .8; filter: drop-shadow(0 0 8px color-mix(in oklab, var(--gold) 35%, transparent)); } }
 .icon-pulse { animation: icon-pulse 4s ease-in-out infinite; }
 
 .cursor-glow { position: relative; overflow: hidden; }

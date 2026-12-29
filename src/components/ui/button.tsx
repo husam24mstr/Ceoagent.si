@@ -18,7 +18,7 @@ const buttonVariants = cva(
         link: "text-primary underline-offset-4 hover:underline",
         premium: "premium-button border border-primary/50 bg-primary text-primary-foreground",
         glass: "premium-button border border-border bg-card text-foreground hover:border-primary/40",
-        gold: "premium-button border border-gold/40 bg-background text-gold",
+        gold: "premium-button border border-border bg-surface text-foreground hover:border-primary/40",
       },
       size: {
         default: "h-9 px-4 py-2",
