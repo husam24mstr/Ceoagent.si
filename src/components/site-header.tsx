@@ -20,6 +20,9 @@ export function SiteHeader() {
             <a href="/#sample-memo">Sample memo</a>
           </Button>
           <Button asChild variant="ghost" className="hidden px-2 lg:inline-flex lg:px-4">
+            <Link to="/agent-hub">Agent Hub</Link>
+          </Button>
+          <Button asChild variant="ghost" className="hidden px-2 lg:inline-flex lg:px-4">
             <Link to="/guides">Guides</Link>
           </Button>
           <Button asChild variant="ghost" className="px-2 sm:px-4">

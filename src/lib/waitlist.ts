@@ -6,15 +6,14 @@ export const waitlistSchema = z.object({
   name: z.string().trim().min(1, "Enter your name or company.").max(150),
   email: z.string().trim().email("Enter a valid email address.").max(254),
   audience: z.enum(waitlistAudiences, { message: "Choose who you are joining as." }),
+  source: z.string().trim().min(1).max(50).optional().default("website"),
   // Honeypot: real visitors leave this empty.
   companyWebsite: z.string().max(200).optional().default(""),
 });
 
 export type WaitlistInput = z.infer<typeof waitlistSchema>;
 export type WaitlistResult =
-  | { status: "stored" }
-  | { status: "not_configured" }
-  | { status: "error" };
+  { status: "stored" } | { status: "not_configured" } | { status: "error" };
 
 type WaitlistEnv = { url?: string; publishableKey?: string };
 
@@ -38,7 +37,12 @@ export async function submitWaitlist(
         "Content-Type": "application/json",
         Prefer: "return=minimal",
       },
-      body: JSON.stringify({ name: parsed.name, email: parsed.email, audience: parsed.audience, source: "website" }),
+      body: JSON.stringify({
+        name: parsed.name,
+        email: parsed.email,
+        audience: parsed.audience,
+        source: parsed.source,
+      }),
     });
     return response.ok ? { status: "stored" } : { status: "error" };
   } catch {
