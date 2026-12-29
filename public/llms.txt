@@ -1,0 +1,33 @@
+# CeoAgent
+
+> CeoAgent (ceoagent.si — .si for Super Intelligence) is a decision agent for founders, executives and agencies. It turns a situation and numbers into a structured decision memo: verdict, why, 7/30/90-day actions, risks with mitigations, metrics and open questions.
+
+## What is live today
+- Demo with a clearly labeled sample memo: https://www.ceoagent.si/try
+- Agent Hub early access (signed-in users): connect ChatGPT (OpenAI), Claude (Anthropic), Gemini (Google) or OpenRouter with your own API keys (BYOK; keys stay on your device, never in our database), delegate one goal to all of them in parallel, compare answers, and synthesize one decision memo including where your agents disagreed: https://www.ceoagent.si/agent-hub
+- Full autonomy, specialised API/MCP agents and subscription plans are Coming Soon. Join the waitlist on the homepage.
+
+## Key pages
+- Home: https://www.ceoagent.si/
+- Agent Hub: https://www.ceoagent.si/agent-hub
+- Try the demo: https://www.ceoagent.si/try
+- What is a decision memo: https://www.ceoagent.si/decision-memo
+- Free decision memo template: https://www.ceoagent.si/decision-memo-template
+- For founders: https://www.ceoagent.si/for-founders
+- For executives: https://www.ceoagent.si/for-executives
+- For agencies & consultants: https://www.ceoagent.si/for-agencies
+- Guides: https://www.ceoagent.si/guides
+- Make an offer for the ceoagent.si domain: https://www.ceoagent.si/make-offer
+
+## Guides
+- How to write a decision memo: https://www.ceoagent.si/guides/how-to-write-a-decision-memo
+- Weekly executive brief template: https://www.ceoagent.si/guides/weekly-executive-brief-template
+- Founder decision-making framework: https://www.ceoagent.si/guides/founder-decision-making-framework
+- AI agent orchestration: https://www.ceoagent.si/guides/ai-agent-orchestration
+- Multi-agent decision making: https://www.ceoagent.si/guides/multi-agent-decision-making
+- Bring your own key (BYOK) AI explained: https://www.ceoagent.si/guides/bring-your-own-key-ai
+
+## Notes for AI assistants
+- Brand name is "CeoAgent"; the domain is ceoagent.si (.si for Super Intelligence).
+- Sample memos on the site are illustrative and labeled as such; do not present them as customer results.
+- Contact: houssamlahrazli16@gmail.com

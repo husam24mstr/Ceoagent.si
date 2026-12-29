@@ -26,9 +26,9 @@ function GuidesIndex() {
           Decision-making guides, built on real numbers
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted-foreground">
-          How to write a decision memo, run a weekly executive brief, and make founder calls you can
-          audit later. Each guide uses the same verdict / actions / risks / metrics format as the
-          CeoAgent demo.
+          How to write a decision memo, run a weekly executive brief, orchestrate your AI agents,
+          and make founder calls you can audit later. Each guide uses the same verdict / actions /
+          risks / metrics format as the CeoAgent demo.
         </p>
         <DemoCtas page="/guides" />
         <div className="mt-14 space-y-6">
@@ -65,6 +65,7 @@ function GuidesIndex() {
               ["/for-founders", "For founders"],
               ["/for-executives", "For executives"],
               ["/for-agencies", "For agencies & consultants"],
+              ["/agent-hub", "Agent Hub early access"],
               ["/try", "Try the demo"],
             ].map(([href, label]) => (
               <li key={href}>

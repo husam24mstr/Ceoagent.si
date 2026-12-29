@@ -65,6 +65,12 @@ function AgentHubPage() {
           distributing work, deciding within your limits and summarizing everything — is in
           development.
         </p>
+        <p className="mt-4 max-w-3xl text-sm leading-relaxed text-muted-foreground">
+          Free to start: the demo and sample memo cost nothing, and Agent Hub runs on your own
+          provider keys — including a provider free tier where one is offered (for example Gemini).
+          You pay your provider only for usage beyond its free tier; CeoAgent does not mark up your
+          tokens.
+        </p>
         <div className="mt-9 flex flex-wrap gap-3">
           <Button asChild variant="premium" className="breathing h-12 px-6">
             <Link

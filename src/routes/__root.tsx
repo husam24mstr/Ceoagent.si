@@ -41,8 +41,7 @@ function NotFoundComponent() {
 function ErrorComponent({ error, reset }: ErrorComponentProps) {
   console.error(error);
   const router = useRouter();
-  useEffect(() => {
-  }, [error]);
+  useEffect(() => {}, [error]);
 
   return (
     <div className="flex min-h-screen items-center justify-center bg-background px-4">
@@ -81,13 +80,22 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
+      { name: "theme-color", content: "#0B0F19" },
       { name: "google-site-verification", content: "EDik5WsPTnQbUZ1E-2GKzBw8GwK5LktIsNYKMzDBMOM" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:site_name", content: "CeoAgent" },
-      { name: "description", content: "CeoAgent turns your situation and numbers into a decision memo and weekly executive brief for founders, executives, and agencies." },
+      {
+        name: "description",
+        content:
+          "CeoAgent turns your situation and numbers into a decision memo and weekly executive brief for founders, executives, and agencies.",
+      },
       { property: "og:title", content: "CeoAgent | Your AI chief of staff" },
-      { property: "og:description", content: "CeoAgent turns your situation and numbers into a decision memo and weekly executive brief for founders, executives, and agencies." },
+      {
+        property: "og:description",
+        content:
+          "CeoAgent turns your situation and numbers into a decision memo and weekly executive brief for founders, executives, and agencies.",
+      },
     ],
     links: [
       {
@@ -95,8 +103,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: appCss,
       },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" },
-      { rel: 'icon', href: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230B0F19'/><text x='50%' y='50%' font-size='60' font-family='sans-serif' font-weight='bold' fill='%23ffffff' dominant-baseline='central' text-anchor='middle'>CA</text></svg>" }
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap",
+      },
+      {
+        rel: "icon",
+        href: "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230B0F19'/><text x='50%' y='50%' font-size='60' font-family='sans-serif' font-weight='bold' fill='%23ffffff' dominant-baseline='central' text-anchor='middle'>CA</text></svg>",
+      },
     ],
   }),
   shellComponent: RootShell,
@@ -126,7 +140,10 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <MotionConfig reducedMotion="user"><SiteHeader /><Outlet /></MotionConfig>
+      <MotionConfig reducedMotion="user">
+        <SiteHeader />
+        <Outlet />
+      </MotionConfig>
     </QueryClientProvider>
   );
 }
