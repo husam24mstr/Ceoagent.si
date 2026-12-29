@@ -84,4 +84,11 @@ describe("SEO / traffic pages", () => {
     expect(source("src/components/site-header.tsx")).toContain("/guides");
     expect(source("public/robots.txt")).toContain("Sitemap: https://www.ceoagent.si/sitemap.xml");
   });
+
+  it("root head carries the Google Search Console verification meta tag", () => {
+    const root = source("src/routes/__root.tsx");
+    expect(root).toContain(
+      '{ name: "google-site-verification", content: "EDik5WsPTnQbUZ1E-2GKzBw8GwK5LktIsNYKMzDBMOM" }',
+    );
+  });
 });
