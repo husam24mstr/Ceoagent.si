@@ -46,7 +46,7 @@ export function SiteFooter() {
           </p>
           <a
             className="inline-flex min-h-11 items-center gap-1 text-sm font-medium text-primary underline-offset-4 hover:underline"
-            href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Offer for ceoagent.si domain")}`}
+            href="/make-offer"
           >
             Make an offer <ArrowUpRight className="h-3.5 w-3.5" />
           </a>
@@ -61,7 +61,9 @@ export function SiteFooter() {
             </p>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
               Your AI chief of staff. Decision memos and weekly briefs.
-              <span className="mt-2 block font-medium text-gold">CeoAgent.si — .si for Super Intelligence</span>
+              <span className="mt-2 block font-medium text-gold">
+                CeoAgent.si — .si for Super Intelligence
+              </span>
             </p>
             <a
               href={`mailto:${CONTACT_EMAIL}`}
