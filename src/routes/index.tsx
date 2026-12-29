@@ -33,6 +33,7 @@ import { WaitlistForm } from "@/components/waitlist-form";
 import { SampleMemoPreview } from "@/components/sample-memo";
 import { engines } from "@/lib/engines";
 import { LegalLinks } from "@/components/legal-links";
+import { OG_IMAGE_URL, softwareApplicationJsonLd } from "@/lib/seo-head";
 
 function NeuralVisual() {
   const nodes = [
@@ -82,8 +83,11 @@ export const Route = createFileRoute("/")({
       { name: "twitter:title", content: "CeoAgent.si — Try the decision memo demo" },
       { name: "twitter:description", content: "Try the CeoAgent.si demo: describe a decision, add your numbers, and get a structured decision memo — verdict, 7/30/90-day actions, risks, and metrics. Full product and plans coming soon." },
       { name: "robots", content: "index, follow" },
+      { property: "og:image", content: OG_IMAGE_URL },
+      { name: "twitter:image", content: OG_IMAGE_URL },
     ],
     links: [{ rel: "canonical", href: "https://www.ceoagent.si/" }],
+    scripts: [{ type: "application/ld+json", children: softwareApplicationJsonLd }],
   }),
   component: Index,
 });
@@ -357,7 +361,7 @@ function Index() {
             <Gem className="mx-auto h-9 w-9 text-gold icon-pulse" />
             <p className="mt-6 text-xs font-semibold uppercase tracking-widest text-gold">Coming Soon</p>
             <h2 className="mt-4 text-3xl font-semibold leading-tight sm:text-5xl">The full product &amp; plans are coming soon.</h2>
-            <p className="mx-auto mt-5 max-w-2xl text-muted-foreground">Accounts, saved reports, and subscription plans are on the way. The demo is live today — try it with a real decision, then join the waitlist to be first in when the full product opens.</p>
+            <p className="mx-auto mt-5 max-w-2xl text-muted-foreground">Accounts, saved reports, and subscription plans are on the way. Explore the demo and sample memo today, then join the waitlist to be first in when the full product opens.</p>
             <div className="mt-9 flex flex-wrap justify-center gap-3">
               <Button asChild variant="premium" className="breathing h-12 px-6"><Link to="/try">Try the demo today <ArrowRight /></Link></Button>
               <Button asChild variant="gold" className="h-12 px-6"><a href="#waitlist">Join the waitlist</a></Button>
@@ -371,7 +375,7 @@ function Index() {
           <Gem className="mx-auto h-8 w-8 text-gold icon-pulse" />
           <p className="mt-6 text-xs font-semibold uppercase text-muted-foreground">Stay in the loop</p>
           <h2 className="mt-4 text-3xl font-semibold leading-tight sm:text-5xl">Be first to put <span className="text-gold">CeoAgent.si</span> to work.</h2>
-          <p className="mx-auto mt-5 max-w-2xl text-muted-foreground">The demo is live today. Join the list and we will tell you when the full product and plans open.</p>
+          <p className="mx-auto mt-5 max-w-2xl text-muted-foreground">Explore the demo and sample memo today. Join the list and we will tell you when the full product and plans open.</p>
           <div className="mx-auto max-w-2xl"><WaitlistForm /></div>
         </motion.div>
       </section>
@@ -396,7 +400,7 @@ function Index() {
           <div className="grid gap-12 pb-16 md:grid-cols-[2fr_1fr_1fr_1fr]">
             <div><Logo /><p className="mt-5 text-xl font-semibold">CeoAgent.si</p><p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">Your AI chief of staff.<br />Decision memos and weekly briefs.</p><a href={CONTACT} className="mt-6 inline-flex items-center gap-2 text-sm text-gold"><Mail className="h-4 w-4" /> Support <ArrowUpRight className="h-3 w-3" /></a></div>
             <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Platform</h3><nav aria-label="Platform" className="mt-6 flex flex-col gap-4 text-sm"><a className="nav-link" href="#capabilities">Capabilities</a><a className="nav-link" href="#audiences">Who it is for</a><a className="nav-link" href="#how-it-works">How It Works</a><a className="nav-link" href="#security">Trust &amp; Privacy</a></nav></div>
-            <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Company</h3><nav aria-label="Company" className="mt-6 flex flex-col gap-4 text-sm"><a className="nav-link" href="/try">Try the demo</a><a className="nav-link" href="#sample-memo">Sample memo</a><a className="nav-link" href="#waitlist">Join the list</a><a className="nav-link" href={`${CONTACT}?subject=${encodeURIComponent("Offer for CeoAgent.si domain")}`}>Domain for sale — make an offer</a></nav></div>
+            <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Company</h3><nav aria-label="Company" className="mt-6 flex flex-col gap-4 text-sm"><a className="nav-link" href="/try">Try the demo</a><a className="nav-link" href="#sample-memo">Sample memo</a><a className="nav-link" href="#waitlist">Join the list</a><a className="nav-link" href="/decision-memo">Decision memo</a><a className="nav-link" href="/decision-memo-template">Memo template</a><a className="nav-link" href="/guides">Guides</a><a className="nav-link" href="/for-founders">For founders</a><a className="nav-link" href="/for-executives">For executives</a><a className="nav-link" href="/for-agencies">For agencies</a><a className="nav-link" href={`${CONTACT}?subject=${encodeURIComponent("Offer for CeoAgent.si domain")}`}>Domain for sale — make an offer</a></nav></div>
             <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Trust & Legal</h3><nav aria-label="Trust and legal" className="mt-6 flex flex-col gap-4 text-sm"><LegalLinks /><a href="#security" className="nav-link">Security</a></nav></div>
           </div>
           <div className="flex flex-col justify-between gap-5 border-t border-border pt-7 text-xs text-muted-foreground sm:flex-row"><p>© 2026 CeoAgent.si. All rights reserved.</p><p>For founders, executives &amp; agencies</p></div>

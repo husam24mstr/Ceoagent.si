@@ -6,10 +6,24 @@ import { sitemapStaticPaths, sitemapXML } from "@/lib/sitemap";
 import { engines } from "@/lib/engines";
 
 describe("Public sitemap", () => {
-  it("includes the homepage and all eight engine URLs but not the sitemap endpoint", () => {
+  it("includes homepage, engines and SEO pages but not the sitemap endpoint", () => {
     const router = createRouter({ routeTree, context: { queryClient: new QueryClient() } });
     expect(sitemapStaticPaths(router)).toEqual(
-      ["/", "/pricing", "/try", ...engines.map((engine) => `/engines/${engine.slug}`)].sort(),
+      [
+        "/",
+        "/pricing",
+        "/try",
+        "/decision-memo",
+        "/decision-memo-template",
+        "/for-founders",
+        "/for-executives",
+        "/for-agencies",
+        "/guides",
+        "/guides/how-to-write-a-decision-memo",
+        "/guides/weekly-executive-brief-template",
+        "/guides/founder-decision-making-framework",
+        ...engines.map((engine) => `/engines/${engine.slug}`),
+      ].sort(),
     );
   });
   it("uses the published origin without fabricated modification dates", () => {

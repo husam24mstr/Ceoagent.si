@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0b0f19"/>
+  <rect x="60" y="60" width="1080" height="510" rx="28" fill="none" stroke="#c9a227" stroke-width="3"/>
+  <rect x="100" y="100" width="120" height="120" rx="24" fill="#141c2d" stroke="#c9a227" stroke-width="2"/>
+  <text x="160" y="178" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="700" fill="#f5f5f0" text-anchor="middle">CA</text>
+  <text x="100" y="320" font-family="Inter, Arial, sans-serif" font-size="84" font-weight="700" fill="#f5f5f0">CeoAgent.si</text>
+  <text x="100" y="400" font-family="Inter, Arial, sans-serif" font-size="44" fill="#aab2c3">Decision memos for founders,</text>
+  <text x="100" y="455" font-family="Inter, Arial, sans-serif" font-size="44" fill="#aab2c3">executives &amp; agencies</text>
+  <rect x="100" y="500" width="420" height="52" rx="26" fill="none" stroke="#c9a227" stroke-width="2"/>
+  <text x="310" y="534" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" fill="#c9a227" text-anchor="middle">Try the demo · Coming soon</text>
+</svg>
