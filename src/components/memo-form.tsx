@@ -56,7 +56,7 @@ export function MemoForm({
     }
   }
 
-  const label = "text-xs font-medium text-muted-foreground";
+  const label = "text-sm font-medium text-foreground";
   return (
     <form onSubmit={submit} className="flex flex-col gap-4">
       {showSamples && (
@@ -171,7 +171,7 @@ export function MemoForm({
         {loading ? <LoaderCircle className="animate-spin" /> : <Sparkles />}
         {loading ? "Your agent is thinking…" : submitLabel}
       </Button>
-      <p role={error ? "alert" : undefined} className="min-h-5 text-sm text-gold">
+      <p role={error ? "alert" : undefined} className="min-h-5 text-sm font-medium text-primary">
         {error}
       </p>
     </form>

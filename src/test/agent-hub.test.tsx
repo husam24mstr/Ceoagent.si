@@ -23,7 +23,7 @@ describe("Agent Hub concept", () => {
       "ChatGPT, Claude, Gemini",
       "API or MCP",
       "Try the demo today",
-      "Domain for sale",
+      "SiteFooter",
       'source="agent-hub"',
       "sitemap: true",
       "seoHead",

@@ -143,7 +143,7 @@ function AppPage() {
         <h1 className="text-3xl font-semibold">Your agent</h1>
         <p
           role="alert"
-          className="mt-6 rounded-lg border border-gold/50 bg-surface p-5 text-sm leading-relaxed text-muted-foreground"
+          className="mt-6 rounded-lg border border-border bg-surface p-5 text-sm leading-relaxed text-muted-foreground"
         >
           {SUPABASE_NOT_CONFIGURED}
         </p>

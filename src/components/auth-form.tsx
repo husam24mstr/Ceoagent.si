@@ -59,7 +59,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
       {!configured ? (
         <p
           role="alert"
-          className="mt-8 rounded-lg border border-gold/50 bg-surface p-5 text-sm leading-relaxed text-muted-foreground"
+          className="mt-8 rounded-lg border border-border bg-surface p-5 text-sm leading-relaxed text-muted-foreground"
         >
           {SUPABASE_NOT_CONFIGURED}
         </p>
@@ -114,14 +114,14 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
         {mode === "signup" ? (
           <>
             Already have an account?{" "}
-            <Link to="/login" className="text-gold hover:underline">
+            <Link to="/login" className="text-primary hover:underline">
               Sign in
             </Link>
           </>
         ) : (
           <>
             New to CeoAgent.si?{" "}
-            <Link to="/signup" className="text-gold hover:underline">
+            <Link to="/signup" className="text-primary hover:underline">
               Create a free account
             </Link>
           </>

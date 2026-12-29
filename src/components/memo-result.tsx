@@ -7,7 +7,7 @@ function Section({ title, items }: { title: string; items: string[] }) {
   return (
     <div>
       <h3 className="text-sm font-semibold">{title}</h3>
-      <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-relaxed text-muted-foreground">
+      <ul className="mt-2 list-disc space-y-2 pl-5 text-base leading-relaxed text-muted-foreground">
         {items.map((item) => (
           <li key={item}>{item}</li>
         ))}
@@ -72,7 +72,7 @@ export function MemoResult({
           </div>
         )}
       </div>
-      <p className="mt-4 border-l-2 border-gold pl-4 leading-relaxed">{memo.verdict}</p>
+      <p className="mt-4 border-l-2 border-primary pl-4 text-base leading-relaxed">{memo.verdict}</p>
       <div className="mt-7 grid gap-7 md:grid-cols-2">
         <Section title="Why" items={memo.why} />
         <Section title="Metrics to watch" items={memo.metrics} />
@@ -81,7 +81,7 @@ export function MemoResult({
         <Section title="Next 90 days" items={memo.actions90Days} />
         <div>
           <h3 className="text-sm font-semibold">Risks &amp; mitigations</h3>
-          <ul className="mt-2 list-disc space-y-1 pl-5 text-sm leading-relaxed text-muted-foreground">
+          <ul className="mt-2 list-disc space-y-2 pl-5 text-base leading-relaxed text-muted-foreground">
             {memo.risks.map((entry) => (
               <li key={entry.risk}>
                 <span className="text-foreground">{entry.risk}</span> — {entry.mitigation}

@@ -36,10 +36,12 @@ describe("Demo-first site (plans deferred)", () => {
     expect(home).not.toContain("/pricing");
     expect(home).not.toMatch(/\$(29|59|99)/);
     // Subtle domain-for-sale presence, no price, demo stays primary.
-    expect(home).toContain("Domain for sale");
-    expect(home).toContain("available for");
-    expect(home).toContain("Make an offer");
-    expect(home).toContain("Offer for CeoAgent.si domain");
+    expect(home).toContain("SiteFooter");
+    const footer = source("src/components/site-footer.tsx");
+    expect(footer).toContain("Domain for sale");
+    expect(footer).toContain("available for");
+    expect(footer).toContain("Make an offer");
+    expect(footer).toContain("Offer for CeoAgent.si domain");
   });
 
   it("/pricing is a coming-soon page with no plan cards or checkout", () => {
