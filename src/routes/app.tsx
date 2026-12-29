@@ -31,7 +31,7 @@ type Report = {
 export const Route = createFileRoute("/app")({
   staticData: { sitemap: false },
   head: () => ({
-    meta: [{ title: "Your agent | CeoAgent.si" }, { name: "robots", content: "noindex" }],
+    meta: [{ title: "Your agent | CeoAgent" }, { name: "robots", content: "noindex" }],
   }),
   validateSearch: (
     search: Record<string, unknown>,

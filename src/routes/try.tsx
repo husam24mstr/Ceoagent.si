@@ -16,13 +16,13 @@ export const Route = createFileRoute("/try")({
   staticData: { sitemap: true },
   head: () => ({
     meta: [
-      { title: "Try the demo — decision memo agent | CeoAgent.si" },
+      { title: "Try the demo — decision memo agent | CeoAgent" },
       {
         name: "description",
         content:
-          "Try the CeoAgent.si demo free: describe a decision, add your numbers, and get a structured decision memo — verdict, 7/30/90-day actions, risks, and metrics. Full product and plans coming soon.",
+          "Try the CeoAgent demo free: describe a decision, add your numbers, and get a structured decision memo — verdict, 7/30/90-day actions, risks, and metrics. Full product and plans coming soon.",
       },
-      { property: "og:title", content: "Try the demo — decision memo agent | CeoAgent.si" },
+      { property: "og:title", content: "Try the demo — decision memo agent | CeoAgent" },
       { property: "og:url", content: "https://www.ceoagent.si/try" },
     ],
     links: [{ rel: "canonical", href: "https://www.ceoagent.si/try" }],
@@ -73,7 +73,7 @@ function TryPage() {
           Try the demo: put the agent to work.
         </h1>
         <p className="mt-5 max-w-2xl text-lg text-muted-foreground">
-          Describe a real decision, add your numbers, and CeoAgent.si returns a decision memo:
+          Describe a real decision, add your numbers, and CeoAgent returns a decision memo:
           verdict, why, actions for the next 7/30/90 days, risks, and metrics to watch. Start from a
           sample prompt below, or bring your own decision. Your first memo is free.
         </p>

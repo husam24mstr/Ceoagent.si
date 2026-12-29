@@ -61,25 +61,25 @@ export const Route = createFileRoute("/")({
   staticData: { sitemap: true },
   head: () => ({
     meta: [
-      { title: "CeoAgent.si — Try the decision memo demo" },
+      { title: "CeoAgent — Try the decision memo demo" },
       {
         name: "description",
         content:
-          "Try the CeoAgent.si demo: describe a decision, add your numbers, and get a structured decision memo — verdict, 7/30/90-day actions, risks, and metrics. Full product and plans coming soon.",
+          "Try the CeoAgent demo: describe a decision, add your numbers, and get a structured decision memo — verdict, 7/30/90-day actions, risks, and metrics. Full product and plans coming soon.",
       },
-      { property: "og:title", content: "CeoAgent.si — Try the decision memo demo" },
+      { property: "og:title", content: "CeoAgent — Try the decision memo demo" },
       {
         property: "og:description",
         content:
-          "Try the CeoAgent.si demo: describe a decision, add your numbers, and get a structured decision memo — verdict, 7/30/90-day actions, risks, and metrics. Full product and plans coming soon.",
+          "Try the CeoAgent demo: describe a decision, add your numbers, and get a structured decision memo — verdict, 7/30/90-day actions, risks, and metrics. Full product and plans coming soon.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:site_name", content: "CeoAgent.si" },
+      { property: "og:site_name", content: "CeoAgent" },
       { property: "og:url", content: "https://www.ceoagent.si/" },
       { property: "og:locale", content: "en_US" },
-      { name: "twitter:title", content: "CeoAgent.si — Try the decision memo demo" },
-      { name: "twitter:description", content: "Try the CeoAgent.si demo: describe a decision, add your numbers, and get a structured decision memo — verdict, 7/30/90-day actions, risks, and metrics. Full product and plans coming soon." },
+      { name: "twitter:title", content: "CeoAgent — Try the decision memo demo" },
+      { name: "twitter:description", content: "Try the CeoAgent demo: describe a decision, add your numbers, and get a structured decision memo — verdict, 7/30/90-day actions, risks, and metrics. Full product and plans coming soon." },
       { name: "robots", content: "index, follow" },
       { property: "og:image", content: OG_IMAGE_URL },
       { name: "twitter:image", content: OG_IMAGE_URL },
@@ -272,7 +272,8 @@ function Index() {
             <span className="inline-flex items-center gap-2 rounded-full border border-gold/60 bg-gold/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-gold shadow-glow"><Gem className="h-3.5 w-3.5 icon-pulse" /> Coming Soon · Full product &amp; plans — demo available today</span>
             <h1 className="mt-7 max-w-2xl text-5xl font-semibold leading-tight sm:text-6xl">A decision agent for founders, executives &amp; agencies.</h1>
             <h2 className="mt-6 max-w-xl text-2xl font-medium leading-tight text-primary sm:text-3xl">Your situation in. A decision memo out.</h2>
-            <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground sm:text-lg">Describe a decision you face, add your numbers, and CeoAgent.si returns a structured decision memo: a clear verdict, why, actions for the next 7/30/90 days, risks, and metrics to watch. Try the demo free — no account needed.</p>
+            <p className="mt-4 text-sm font-medium text-gold">CeoAgent.si — .si for Super Intelligence</p>
+            <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground sm:text-lg">Describe a decision you face, add your numbers, and CeoAgent returns a structured decision memo: a clear verdict, why, actions for the next 7/30/90 days, risks, and metrics to watch. Try the demo free — no account needed.</p>
             <div className="mt-9 flex flex-wrap gap-3">
               <Button asChild variant="premium" className="breathing h-12 px-6"><Link to="/try">Try the demo <ArrowRight /></Link></Button>
               <Button asChild variant="glass" className="h-12 px-6"><a href="#sample-memo">See a sample memo <ArrowUpRight /></a></Button>
@@ -350,7 +351,7 @@ function Index() {
             <ShieldCheck className="h-9 w-9 text-primary" />
             <p className="mt-6 text-xs font-semibold uppercase text-primary">Trust &amp; privacy</p>
             <h2 className="mt-3 text-3xl font-semibold sm:text-4xl">Honest about where we are</h2>
-            <p className="mt-5 max-w-xl leading-relaxed text-muted-foreground">CeoAgent.si is in early access. We would rather tell you exactly what is live, what is illustrative, and what is planned than borrow enterprise badges we have not earned yet.</p>
+            <p className="mt-5 max-w-xl leading-relaxed text-muted-foreground">CeoAgent is in early access. We would rather tell you exactly what is live, what is illustrative, and what is planned than borrow enterprise badges we have not earned yet.</p>
           </motion.div>
           <div className="divide-y divide-border">
             {[[ShieldCheck, "Illustrative demos, labeled", "Demo figures are examples, not your company data and not measured performance claims."], [LockKeyhole, "Private by default", "Waitlist details are stored for early-access contact only and are not publicly readable."], [Fingerprint, "Controls on the roadmap", "SSO, audit logs, and data connectors are planned — we will say so plainly until they ship."]].map(([Icon, title, text]) => {
@@ -380,7 +381,7 @@ function Index() {
       <section id="waitlist" className="waitlist-band px-6 py-20 sm:py-24">
         <motion.div {...fadeUp} className="mx-auto max-w-5xl text-center">
           <p className="mt-6 text-xs font-semibold uppercase text-muted-foreground">Stay in the loop</p>
-          <h2 className="mt-4 text-3xl font-semibold leading-tight sm:text-5xl">Be first to put <span className="text-primary">CeoAgent.si</span> to work.</h2>
+          <h2 className="mt-4 text-3xl font-semibold leading-tight sm:text-5xl">Be first to put <span className="text-primary">CeoAgent</span> to work.</h2>
           <p className="mx-auto mt-5 max-w-2xl text-muted-foreground">Explore the demo and sample memo today. Join the list and we will tell you when the full product and plans open.</p>
           <div className="mx-auto max-w-2xl"><WaitlistForm /></div>
         </motion.div>

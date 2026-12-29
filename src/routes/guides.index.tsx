@@ -9,9 +9,9 @@ export const Route = createFileRoute("/guides/")({
   staticData: { sitemap: true },
   head: () =>
     seoHead({
-      title: "Decision-Making Guides for Founders & Executives | CeoAgent.si",
+      title: "Decision-Making Guides for Founders & Executives | CeoAgent",
       description:
-        "Practical guides on decision memos, weekly executive briefs and founder decision-making — the format behind the CeoAgent.si demo. Free to read, demo to try.",
+        "Practical guides on decision memos, weekly executive briefs and founder decision-making — the format behind the CeoAgent demo. Free to read, demo to try.",
       path: "/guides",
     }),
   component: GuidesIndex,
@@ -28,7 +28,7 @@ function GuidesIndex() {
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted-foreground">
           How to write a decision memo, run a weekly executive brief, and make founder calls you can
           audit later. Each guide uses the same verdict / actions / risks / metrics format as the
-          CeoAgent.si demo.
+          CeoAgent demo.
         </p>
         <DemoCtas page="/guides" />
         <div className="mt-14 space-y-6">

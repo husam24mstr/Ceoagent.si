@@ -41,12 +41,12 @@ export function SiteFooter() {
           className="mb-12 flex flex-wrap items-center justify-between gap-3 rounded-lg border border-border bg-surface px-5 py-4"
         >
           <p className="text-sm text-muted-foreground">
-            <span className="font-medium text-foreground">Domain for sale:</span> CeoAgent.si is
+            <span className="font-medium text-foreground">Domain for sale:</span> ceoagent.si is
             available for acquisition.
           </p>
           <a
             className="inline-flex min-h-11 items-center gap-1 text-sm font-medium text-primary underline-offset-4 hover:underline"
-            href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Offer for CeoAgent.si domain")}`}
+            href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("Offer for ceoagent.si domain")}`}
           >
             Make an offer <ArrowUpRight className="h-3.5 w-3.5" />
           </a>
@@ -57,10 +57,11 @@ export function SiteFooter() {
               <span className="ca-mark" aria-hidden="true">
                 CA
               </span>
-              <span className="text-lg font-semibold">CeoAgent.si</span>
+              <span className="text-lg font-semibold">CeoAgent</span>
             </p>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
               Your AI chief of staff. Decision memos and weekly briefs.
+              <span className="mt-2 block font-medium text-gold">CeoAgent.si — .si for Super Intelligence</span>
             </p>
             <a
               href={`mailto:${CONTACT_EMAIL}`}
@@ -89,7 +90,7 @@ export function SiteFooter() {
           ))}
         </div>
         <div className="flex flex-col justify-between gap-4 border-t border-border pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center">
-          <p>© 2026 CeoAgent.si. All rights reserved.</p>
+          <p>© 2026 CeoAgent. All rights reserved.</p>
           <LegalLinks />
         </div>
       </div>
