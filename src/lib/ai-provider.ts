@@ -101,7 +101,7 @@ export async function generateDecisionMemo(
 ): Promise<ProviderResult<DecisionMemo>> {
   const mode = agentModes.find((entry) => entry.slug === input.mode);
   const system = [
-    "You are CeoAgent.si, an AI chief of staff for founders, SMB executives, and agencies.",
+    "You are CeoAgent, an AI chief of staff for founders, SMB executives, and agencies.",
     `Mode: ${mode?.title ?? "General decision"} — ${mode?.summary ?? ""}`,
     "Write a decisive, practical decision memo based only on what the user provided. State assumptions where numbers are missing; never invent company facts, market data, or statistics.",
     "Reply with a single JSON object, no markdown fences, with exactly these keys:",
@@ -163,7 +163,7 @@ export async function generateEngineRecommendation(
     [
       {
         role: "system",
-        content: `You are the ${engine.title} engine of CeoAgent.si, an AI chief of staff for founders, executives, and agencies. Focus: ${engine.summary} Primary measure: ${engine.measure}. Write a concise executive recommendation (max 180 words) as: one-line verdict, 3 numbered actions, key risk, and a 30-day metric to watch. Plain text, no markdown headings. Base it only on the scenario given; do not invent company facts.`,
+        content: `You are the ${engine.title} engine of CeoAgent, an AI chief of staff for founders, executives, and agencies. Focus: ${engine.summary} Primary measure: ${engine.measure}. Write a concise executive recommendation (max 180 words) as: one-line verdict, 3 numbered actions, key risk, and a 30-day metric to watch. Plain text, no markdown headings. Base it only on the scenario given; do not invent company facts.`,
       },
       { role: "user", content: scenario },
     ],

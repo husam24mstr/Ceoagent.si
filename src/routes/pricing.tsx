@@ -13,21 +13,21 @@ export const Route = createFileRoute("/pricing")({
   staticData: { sitemap: true },
   head: () => ({
     meta: [
-      { title: "Plans coming soon — try the demo | CeoAgent.si" },
+      { title: "Plans coming soon — try the demo | CeoAgent" },
       {
         name: "description",
         content:
-          "CeoAgent.si plans are coming soon. Try the decision-memo demo free today and join the waitlist to hear when the full product opens.",
+          "CeoAgent plans are coming soon. Try the decision-memo demo free today and join the waitlist to hear when the full product opens.",
       },
-      { property: "og:title", content: "Plans coming soon — try the demo | CeoAgent.si" },
+      { property: "og:title", content: "Plans coming soon — try the demo | CeoAgent" },
       {
         property: "og:description",
-        content: "Try the CeoAgent.si decision-memo demo free. Full product and plans coming soon.",
+        content: "Try the CeoAgent decision-memo demo free. Full product and plans coming soon.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { property: "og:url", content: "https://www.ceoagent.si/pricing" },
-      { name: "twitter:title", content: "Plans coming soon — try the demo | CeoAgent.si" },
+      { name: "twitter:title", content: "Plans coming soon — try the demo | CeoAgent" },
       {
         name: "twitter:description",
         content: "Try the decision-memo demo free today. Plans coming soon.",
@@ -57,7 +57,7 @@ function PricingPage() {
               Plans coming soon — try the demo free.
             </h1>
             <p className="mx-auto mt-5 max-w-xl text-lg text-muted-foreground">
-              The full CeoAgent.si product and its plans are on the way. Today you can already put
+              The full CeoAgent product and its plans are on the way. Today you can already put
               the agent to work: describe a decision, add your numbers, and get a structured
               decision memo in the free demo.
             </p>

@@ -33,8 +33,8 @@ export function seoHead({
         description,
         url,
         image: OG_IMAGE_URL,
-        author: { "@type": "Organization", name: "CeoAgent.si", url: SITE_URL },
-        publisher: { "@type": "Organization", name: "CeoAgent.si", url: SITE_URL },
+        author: { "@type": "Organization", name: "CeoAgent", url: SITE_URL },
+        publisher: { "@type": "Organization", name: "CeoAgent", url: SITE_URL },
       }),
     });
   }
@@ -61,7 +61,7 @@ export function seoHead({
       { property: "og:type", content: type },
       { property: "og:url", content: url },
       { property: "og:image", content: OG_IMAGE_URL },
-      { property: "og:site_name", content: "CeoAgent.si" },
+      { property: "og:site_name", content: "CeoAgent" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
@@ -76,7 +76,7 @@ export function seoHead({
 export const softwareApplicationJsonLd = JSON.stringify({
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  name: "CeoAgent.si",
+  name: "CeoAgent",
   url: SITE_URL,
   applicationCategory: "BusinessApplication",
   operatingSystem: "Web",

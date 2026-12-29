@@ -9,12 +9,12 @@ export function SiteHeader() {
         <Link
           to="/"
           className="flex min-h-11 shrink-0 items-center gap-2.5"
-          aria-label="CeoAgent.si home"
+          aria-label="CeoAgent home"
         >
           <span className="ca-mark" aria-hidden="true">
             CA
           </span>
-          <span className="text-base font-semibold sm:text-lg">CeoAgent.si</span>
+          <span className="text-base font-semibold sm:text-lg">CeoAgent</span>
         </Link>
         <nav
           aria-label="Main navigation"

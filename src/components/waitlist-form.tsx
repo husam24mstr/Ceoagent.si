@@ -59,7 +59,7 @@ export function WaitlistForm({ source = "website" }: { source?: string }) {
         <p className="text-sm text-muted-foreground">Early access is opening in stages.</p>
       </div>
       {status === "stored" && <p role="status" className="mt-4 text-sm font-medium text-gold">You are on the waitlist. We will be in touch when early access opens.</p>}
-      {(status === "not_configured" || status === "error") && <p role="alert" className="mt-4 text-sm font-medium text-gold">We could not store your signup just now. Please email <a className="underline" href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("CeoAgent.si early access")}`}>{CONTACT_EMAIL}</a> and we will add you manually.</p>}
+      {(status === "not_configured" || status === "error") && <p role="alert" className="mt-4 text-sm font-medium text-gold">We could not store your signup just now. Please email <a className="underline" href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent("CeoAgent early access")}`}>{CONTACT_EMAIL}</a> and we will add you manually.</p>}
     </form>
   );
 }

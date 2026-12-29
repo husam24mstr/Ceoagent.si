@@ -7,10 +7,11 @@ import { SiteFooter } from "@/components/site-footer";
 const source = (path: string) => readFileSync(join(process.cwd(), path), "utf8");
 
 describe("Theme polish", () => {
-  it("logotype is CA mark + CeoAgent.si, nav tap targets >=44px, secondary links collapse", () => {
+  it("logotype is CA mark + CeoAgent, nav tap targets >=44px, secondary links collapse", () => {
     const header = source("src/components/site-header.tsx");
     expect(header).toContain("ca-mark");
-    expect(header).toContain("CeoAgent.si");
+    expect(header).toContain(">CeoAgent</span>");
+    expect(header).not.toContain("CeoAgent.si");
     expect(header).toContain("min-h-11");
     expect(header).toContain("hidden min-h-11");
   });

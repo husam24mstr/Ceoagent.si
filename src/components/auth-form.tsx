@@ -54,7 +54,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
         {mode === "signup" ? "Create your account" : "Welcome back"}
       </p>
       <h1 className="mt-4 text-4xl font-semibold">
-        {mode === "signup" ? "Start with 3 free memos a month." : "Sign in to CeoAgent.si"}
+        {mode === "signup" ? "Start with 3 free memos a month." : "Sign in to CeoAgent"}
       </h1>
       {!configured ? (
         <p
@@ -120,7 +120,7 @@ export function AuthForm({ mode }: { mode: "login" | "signup" }) {
           </>
         ) : (
           <>
-            New to CeoAgent.si?{" "}
+            New to CeoAgent?{" "}
             <Link to="/signup" className="text-primary hover:underline">
               Create a free account
             </Link>

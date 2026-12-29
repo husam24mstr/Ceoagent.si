@@ -17,7 +17,7 @@ export const Route = createFileRoute("/agent-hub")({
   staticData: { sitemap: true },
   head: () =>
     seoHead({
-      title: "Agent Hub — one agent for all your work | CeoAgent.si",
+      title: "Agent Hub — one agent for all your work | CeoAgent",
       description:
         "Coming soon: add your agents to CeoAgent, delegate all your work, and get one summary. CeoAgent distributes tasks, decides within your limits, and escalates only what needs you.",
       path: "/agent-hub",

@@ -83,10 +83,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { property: "og:site_name", content: "CeoAgent.si" },
-      { name: "description", content: "CeoAgent.si turns your situation and numbers into a decision memo and weekly executive brief for founders, executives, and agencies." },
-      { property: "og:title", content: "CeoAgent.si | Your AI chief of staff" },
-      { property: "og:description", content: "CeoAgent.si turns your situation and numbers into a decision memo and weekly executive brief for founders, executives, and agencies." },
+      { property: "og:site_name", content: "CeoAgent" },
+      { name: "description", content: "CeoAgent turns your situation and numbers into a decision memo and weekly executive brief for founders, executives, and agencies." },
+      { property: "og:title", content: "CeoAgent | Your AI chief of staff" },
+      { property: "og:description", content: "CeoAgent turns your situation and numbers into a decision memo and weekly executive brief for founders, executives, and agencies." },
     ],
     links: [
       {

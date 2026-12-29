@@ -34,15 +34,15 @@ export interface Guide {
 }
 
 const demoNote =
-  "CeoAgent.si is in early access: you can explore the demo and a clearly labeled sample memo today, and join the waitlist for the full product. Plans are coming soon.";
+  "CeoAgent is in early access: you can explore the demo and a clearly labeled sample memo today, and join the waitlist for the full product. Plans are coming soon.";
 
 export const seoPages: Record<string, SeoPage> = {
   decisionMemo: {
     path: "/decision-memo",
     keyword: "decision memo",
-    title: "What Is a Decision Memo? Format, Example & Demo | CeoAgent.si",
+    title: "What Is a Decision Memo? Format, Example & Demo | CeoAgent",
     description:
-      "A decision memo turns a hard call into a verdict, reasoning, 7/30/90-day actions, risks and metrics. See the format, a sample memo, and try the CeoAgent.si demo.",
+      "A decision memo turns a hard call into a verdict, reasoning, 7/30/90-day actions, risks and metrics. See the format, a sample memo, and try the CeoAgent demo.",
     eyebrow: "Decision memo · guide & demo",
     h1: "What is a decision memo — and why leaders write one before they commit",
     intro:
@@ -53,7 +53,7 @@ export const seoPages: Record<string, SeoPage> = {
         heading: "The anatomy of a good decision memo",
         paragraphs: [
           "Every strong decision memo answers five questions in order. First, what is the verdict — the actual decision, stated in one or two sentences, not a list of options. Second, why — the two or four facts or numbers that carry the argument. Third, what happens next, split into actions for the next 7, 30 and 90 days so momentum and accountability are built in. Fourth, what could go wrong, paired with a concrete mitigation for each risk. Fifth, which metrics you will watch, and when you will revisit the call.",
-          "That structure is exactly what the CeoAgent.si demo produces from your situation and numbers, so you can judge the format on a real example before the full product opens.",
+          "That structure is exactly what the CeoAgent demo produces from your situation and numbers, so you can judge the format on a real example before the full product opens.",
         ],
         bullets: [
           "Verdict — the decision, stated plainly, with the constraint that shaped it",
@@ -90,7 +90,7 @@ export const seoPages: Record<string, SeoPage> = {
           "A proposal asks for permission and lists options. A decision memo commits to a verdict and records why, what happens next, and how success will be measured.",
       },
       {
-        question: "Can I generate a decision memo with CeoAgent.si?",
+        question: "Can I generate a decision memo with CeoAgent?",
         answer:
           "The demo is available to explore today with a labeled sample memo, and the full product is coming soon. Join the waitlist to be first in when live generation and saved reports open for everyone.",
       },
@@ -99,7 +99,7 @@ export const seoPages: Record<string, SeoPage> = {
   decisionMemoTemplate: {
     path: "/decision-memo-template",
     keyword: "decision memo template",
-    title: "Free Decision Memo Template (Copy & Use) | CeoAgent.si",
+    title: "Free Decision Memo Template (Copy & Use) | CeoAgent",
     description:
       "Copy a practical decision memo template: verdict, why, 7/30/90-day actions, risks, metrics and open questions. Includes a filled sample and a free demo.",
     eyebrow: "Free template",
@@ -135,7 +135,7 @@ export const seoPages: Record<string, SeoPage> = {
       {
         question: "Is this decision memo template free to use?",
         answer:
-          "Yes. Copy the structure and use it in your own documents. The CeoAgent.si demo shows the same format filled in as a sample memo.",
+          "Yes. Copy the structure and use it in your own documents. The CeoAgent demo shows the same format filled in as a sample memo.",
       },
       {
         question: "Who should write the decision memo?",
@@ -147,17 +147,17 @@ export const seoPages: Record<string, SeoPage> = {
   forFounders: {
     path: "/for-founders",
     keyword: "decision making tool for founders",
-    title: "Decision Memos for Founders | CeoAgent.si Demo",
+    title: "Decision Memos for Founders | CeoAgent Demo",
     description:
       "Founders: turn hiring, pricing, runway and growth calls into structured decision memos with verdicts, 7/30/90-day actions, risks and metrics. Try the demo.",
     eyebrow: "For founders & small teams",
     h1: "Founder decisions, written down like they matter — because they do",
     intro:
-      "As a founder you make expensive calls with incomplete data every week: hire or wait, raise prices or grow volume, chase a new segment or double down. CeoAgent.si turns your situation and numbers into a decision memo you can act on and revisit, instead of a thread of opinions.",
+      "As a founder you make expensive calls with incomplete data every week: hire or wait, raise prices or grow volume, chase a new segment or double down. CeoAgent turns your situation and numbers into a decision memo you can act on and revisit, instead of a thread of opinions.",
     showSample: true,
     sections: [
       {
-        heading: "Decisions founders bring to CeoAgent.si",
+        heading: "Decisions founders bring to CeoAgent",
         paragraphs: [
           "The pattern is always the same: a real constraint (runway, capacity, churn), two plausible options, and a cost for waiting. A memo forces the trade-off into numbers before emotion or urgency decides for you.",
         ],
@@ -193,13 +193,13 @@ export const seoPages: Record<string, SeoPage> = {
   forExecutives: {
     path: "/for-executives",
     keyword: "executive decision memo",
-    title: "Executive Decision Memos & Weekly Briefs | CeoAgent.si",
+    title: "Executive Decision Memos & Weekly Briefs | CeoAgent",
     description:
       "Executives: board-grade decision memos and weekly briefs from your numbers — verdict, actions, risks, metrics. See a sample memo and try the demo.",
     eyebrow: "For CEOs & executives",
     h1: "Board-grade decision memos without the board-pack overhead",
     intro:
-      "Executives do not need more dashboards; they need decisions recorded with reasoning, owners and review dates. CeoAgent.si formats your situation and numbers as a decision memo — verdict, why, 7/30/90-day actions, risks and metrics — ready to share with a leadership team or board.",
+      "Executives do not need more dashboards; they need decisions recorded with reasoning, owners and review dates. CeoAgent formats your situation and numbers as a decision memo — verdict, why, 7/30/90-day actions, risks and metrics — ready to share with a leadership team or board.",
     showSample: true,
     sections: [
       {
@@ -239,7 +239,7 @@ export const seoPages: Record<string, SeoPage> = {
   forAgencies: {
     path: "/for-agencies",
     keyword: "decision memo for consultants",
-    title: "Decision Memos for Agencies & Consultants | CeoAgent.si",
+    title: "Decision Memos for Agencies & Consultants | CeoAgent",
     description:
       "Agencies and consultants: give every client the same decision-memo format — verdict, actions, risks, metrics — and make your advice auditable. Try the demo.",
     eyebrow: "For agencies & consultants",
@@ -272,10 +272,10 @@ export const seoPages: Record<string, SeoPage> = {
       {
         question: "Can I use the memo format with clients today?",
         answer:
-          "Yes — copy the free decision memo template and use the sample memo as a depth reference. The full CeoAgent.si product, with saved reports per client, is coming soon; join the waitlist for early access.",
+          "Yes — copy the free decision memo template and use the sample memo as a depth reference. The full CeoAgent product, with saved reports per client, is coming soon; join the waitlist for early access.",
       },
       {
-        question: "Does CeoAgent.si replace client workshops?",
+        question: "Does CeoAgent replace client workshops?",
         answer:
           "No. Workshops surface options and alignment; the memo records the verdict, actions and metrics afterwards so the workshop outcome survives the week.",
       },
@@ -287,12 +287,12 @@ export const guides: Guide[] = [
   {
     slug: "how-to-write-a-decision-memo",
     keyword: "how to write a decision memo",
-    title: "How to Write a Decision Memo (Step by Step) | CeoAgent.si",
+    title: "How to Write a Decision Memo (Step by Step) | CeoAgent",
     description:
       "Step-by-step guide to writing a decision memo: verdict first, numbers over adjectives, 7/30/90 actions, risks with mitigations, and metrics you will actually review.",
     h1: "How to write a decision memo, step by step",
     intro:
-      "A decision memo is one page that commits you: verdict, reasoning, dated actions, risks and metrics. Here is how to write one in about fifteen minutes, using the same structure as the CeoAgent.si demo and sample memo.",
+      "A decision memo is one page that commits you: verdict, reasoning, dated actions, risks and metrics. Here is how to write one in about fifteen minutes, using the same structure as the CeoAgent demo and sample memo.",
     sections: [
       {
         heading: "1. State the constraint before the ambition",
@@ -353,7 +353,7 @@ export const guides: Guide[] = [
   {
     slug: "weekly-executive-brief-template",
     keyword: "weekly executive brief template",
-    title: "Weekly Executive Brief Template & Guide | CeoAgent.si",
+    title: "Weekly Executive Brief Template & Guide | CeoAgent",
     description:
       "A practical weekly executive brief template: numbers that moved, decisions due, risks, metrics and next actions — in the decision-memo format leaders actually read.",
     h1: "The weekly executive brief: a template leaders actually read",
@@ -382,7 +382,7 @@ export const guides: Guide[] = [
       {
         heading: "Connect the brief to your decision memos",
         paragraphs: [
-          "Every decision due in the brief should graduate into a decision memo with a verdict and 7/30/90 actions; every memo's 30- and 90-day checkpoints should reappear in the brief when they come due. That loop — brief surfaces decisions, memos record them, brief reviews them — is the operating rhythm CeoAgent.si is built around. Explore the demo and sample memo to see the format, and join the waitlist for the full product.",
+          "Every decision due in the brief should graduate into a decision memo with a verdict and 7/30/90 actions; every memo's 30- and 90-day checkpoints should reappear in the brief when they come due. That loop — brief surfaces decisions, memos record them, brief reviews them — is the operating rhythm CeoAgent is built around. Explore the demo and sample memo to see the format, and join the waitlist for the full product.",
         ],
       },
     ],
@@ -402,7 +402,7 @@ export const guides: Guide[] = [
   {
     slug: "founder-decision-making-framework",
     keyword: "founder decision making framework",
-    title: "A Founder Decision-Making Framework That Uses Your Numbers | CeoAgent.si",
+    title: "A Founder Decision-Making Framework That Uses Your Numbers | CeoAgent",
     description:
       "A practical founder decision-making framework: constraint first, verdict in one sentence, staged 7/30/90 commitments, risks with mitigations, metrics with review dates.",
     h1: "A founder decision-making framework built on your numbers",
@@ -441,7 +441,7 @@ export const guides: Guide[] = [
       {
         heading: "Move 5 — Keep the audit trail",
         paragraphs: [
-          "Saved memos turn scattered calls into a track record: which assumptions you over-weight, which risks you under-price, which metrics actually predicted outcomes. That record is the closest thing a founder has to compounding judgment. CeoAgent.si is built to produce and save exactly this format — explore the demo and sample memo today, and join the waitlist for the full product and plans, coming soon.",
+          "Saved memos turn scattered calls into a track record: which assumptions you over-weight, which risks you under-price, which metrics actually predicted outcomes. That record is the closest thing a founder has to compounding judgment. CeoAgent is built to produce and save exactly this format — explore the demo and sample memo today, and join the waitlist for the full product and plans, coming soon.",
         ],
       },
     ],
