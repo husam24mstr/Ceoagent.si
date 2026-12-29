@@ -19,18 +19,23 @@ export const Route = createFileRoute("/agent-hub")({
     seoHead({
       title: "Agent Hub — one agent for all your work | CeoAgent",
       description:
-        "Coming soon: add your agents to CeoAgent, delegate all your work, and get one summary. CeoAgent distributes tasks, decides within your limits, and escalates only what needs you.",
+        "Agent Hub early access is live: connect ChatGPT, Claude, Gemini or OpenRouter with your own API keys, delegate one goal to all of them, and get one decision memo — including where your agents disagreed.",
       path: "/agent-hub",
       faqs: [
         {
           question: "Is the Agent Hub live today?",
           answer:
-            "Not yet — it is in development. The decision-memo demo and sample memo are available today; join the waitlist to be first in when Agent Hub opens.",
+            "Early access is live for signed-in users: connect OpenAI, Anthropic, Google or OpenRouter with your own API keys, delegate a goal, compare answers and synthesize one memo. Full autonomy and specialised API/MCP agents are still in development (Coming Soon).",
         },
         {
-          question: "Which agents will I be able to add?",
+          question: "Which agents can I add?",
           answer:
-            "Models such as ChatGPT, Claude, Gemini and OpenRouter with your own API keys first, then specialised agents connected via API or MCP as integrations open.",
+            "Today: ChatGPT (OpenAI), Claude (Anthropic), Gemini (Google) and OpenRouter, using your own API keys (BYOK). Specialised agents connected via API or MCP come later as integrations open.",
+        },
+        {
+          question: "Where are my API keys stored?",
+          answer:
+            "On your device only, in your browser storage. Keys are never saved in our database; each request sends your key over HTTPS to your provider, and usage is billed by your provider on your key.",
         },
         {
           question: "Will CeoAgent decide things without me?",
@@ -46,28 +51,36 @@ function AgentHubPage() {
   return (
     <>
       <main className="mx-auto max-w-5xl px-6 pb-20 pt-14 sm:pt-20">
-        <span className="inline-flex items-center gap-2 rounded-full border border-gold/60 bg-gold/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-gold shadow-glow">
-          <Gem className="h-3.5 w-3.5 icon-pulse" /> Coming Soon · Agent Hub in development
+        <span className="inline-flex items-center gap-2 rounded-full border border-primary/60 bg-primary/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-primary shadow-glow">
+          <Gem className="h-3.5 w-3.5 icon-pulse" /> Early access live · Full autonomy Coming Soon
         </span>
         <h1 className="mt-6 text-4xl font-semibold leading-tight sm:text-6xl">
           One comprehensive agent for <span className="text-primary">all your work</span>.
         </h1>
         <p className="mt-6 max-w-3xl text-lg leading-relaxed text-muted-foreground">
-          CeoAgent is becoming the CEO of your agents. Add the agents you already work with, give
-          CeoAgent the goal, and it distributes the work across them, manages execution, takes
-          routine decisions itself to keep things moving — and gives you one clear summary of
-          everything, without you having to run any of it.
+          CeoAgent is becoming the CEO of your agents. Early access is live: connect ChatGPT,
+          Claude, Gemini or OpenRouter with your own API keys, delegate one goal to all of them at
+          once, compare their answers, and get one decision memo — including where your agents
+          disagreed. Your keys stay on your device, never in our database. Full autonomy — CeoAgent
+          distributing work, deciding within your limits and summarizing everything — is in
+          development.
         </p>
         <div className="mt-9 flex flex-wrap gap-3">
           <Button asChild variant="premium" className="breathing h-12 px-6">
-            <Link to="/try" onClick={() => track("demo_cta_click", { page: "/agent-hub" })}>
-              Try the demo today <ArrowRight />
+            <Link
+              to="/signup"
+              onClick={() => track("agent_hub_signup_click", { page: "/agent-hub" })}
+            >
+              Start Agent Hub early access <ArrowRight />
             </Link>
           </Button>
           <Button asChild variant="glass" className="h-12 px-6">
-            <a href="#waitlist" onClick={() => track("waitlist_cta_click", { page: "/agent-hub" })}>
-              Join the Agent Hub waitlist
-            </a>
+            <Link to="/login">Sign in to your agents</Link>
+          </Button>
+          <Button asChild variant="glass" className="h-12 px-6">
+            <Link to="/try" onClick={() => track("demo_cta_click", { page: "/agent-hub" })}>
+              Try the demo today
+            </Link>
           </Button>
         </div>
 
@@ -167,12 +180,11 @@ function AgentHubPage() {
           <p className="mt-4 text-xs font-semibold uppercase tracking-widest text-gold">
             Coming Soon
           </p>
-          <h2 className="mt-3 text-2xl font-semibold sm:text-3xl">
-            Be first to put all your agents under one CEO.
-          </h2>
+          <h2 className="mt-3 text-2xl font-semibold sm:text-3xl">Full autonomy is Coming Soon.</h2>
           <p className="mt-3 max-w-xl text-muted-foreground">
-            Agent Hub is in development. Join the waitlist and we will tell you when you can add
-            your agents — meanwhile, the decision-memo demo is ready today.
+            Early access (connect your models, delegate, compare, synthesize) is live above. The
+            full vision — specialised agents via API/MCP, CeoAgent distributing all your work and
+            deciding within your limits — is still in development. Join the waitlist to be first in.
           </p>
           <div className="mt-6 max-w-2xl">
             <WaitlistForm source="agent-hub" />

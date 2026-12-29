@@ -72,7 +72,9 @@ export function MemoResult({
           </div>
         )}
       </div>
-      <p className="mt-4 border-l-2 border-primary pl-4 text-base leading-relaxed">{memo.verdict}</p>
+      <p className="mt-4 border-l-2 border-primary pl-4 text-base leading-relaxed">
+        {memo.verdict}
+      </p>
       <div className="mt-7 grid gap-7 md:grid-cols-2">
         <Section title="Why" items={memo.why} />
         <Section title="Metrics to watch" items={memo.metrics} />
@@ -93,6 +95,11 @@ export function MemoResult({
       <div className="mt-7">
         <Section title="Open questions" items={memo.openQuestions} />
       </div>
+      {memo.disagreements && memo.disagreements.length > 0 && (
+        <div className="mt-7 rounded-lg border border-gold/40 bg-gold/5 p-5">
+          <Section title="Where your agents disagreed" items={memo.disagreements} />
+        </div>
+      )}
       <p className="mt-7 text-[11px] uppercase text-muted-foreground">
         {sample
           ? "Sample memo · illustrative example, not generated from your data"
