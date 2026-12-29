@@ -51,7 +51,7 @@ function RelatedLinks({ currentPath }: { currentPath: string }) {
     { href: "/for-founders", label: "For founders" },
     { href: "/for-executives", label: "For executives" },
     { href: "/for-agencies", label: "For agencies & consultants" },
-    { href: "/agent-hub", label: "Agent Hub (Coming Soon)" },
+    { href: "/agent-hub", label: "Agent Hub early access" },
     { href: "/guides", label: "Guides" },
     ...guides.map((g) => ({ href: `/guides/${g.slug}`, label: g.h1 })),
   ].filter((l) => l.href !== currentPath);

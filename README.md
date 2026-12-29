@@ -47,3 +47,16 @@ Never commit a real `.env` file — environment files are git-ignored; keep secr
 ## Contact
 
 Support and early-access questions: houssamlahrazli16@gmail.com
+
+## Free SEO: IndexNow (Bing/Yandex etc.)
+
+IndexNow key file is public by design: `public/a847fb13c3eaba6027243f2ae92a924e.txt`
+(served at https://www.ceoagent.si/a847fb13c3eaba6027243f2ae92a924e.txt).
+After a deploy that adds/updates pages, ping IndexNow (free, no account):
+
+```bash
+curl "https://api.indexnow.org/indexnow?url=https://www.ceoagent.si/agent-hub&key=a847fb13c3eaba6027243f2ae92a924e"
+```
+
+Repeat per changed URL (or POST a urlList JSON to the same endpoint). Also submit
+the sitemap free in Bing Webmaster Tools and Google Search Console.

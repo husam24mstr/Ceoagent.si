@@ -27,7 +27,7 @@ describe("SEO / traffic pages", () => {
   });
 
   it("guides are substantive and internally linked", () => {
-    expect(guides).toHaveLength(3);
+    expect(guides).toHaveLength(6);
     for (const guide of guides) {
       const words = JSON.stringify(guide).split(/\s+/).length;
       expect(words).toBeGreaterThan(350);

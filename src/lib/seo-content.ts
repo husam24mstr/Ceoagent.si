@@ -458,6 +458,157 @@ export const guides: Guide[] = [
       },
     ],
   },
+  {
+    slug: "ai-agent-orchestration",
+    keyword: "ai agent orchestration",
+    title: "AI Agent Orchestration: One Agent Leading Your Other Agents | CeoAgent",
+    description:
+      "What AI agent orchestration means in practice: connect the models and agents you already use, delegate one goal, compare answers, and get one decision memo.",
+    h1: "AI agent orchestration: one agent leading your other agents",
+    intro:
+      "Most people now work with several AI models and specialised agents — one for writing, one for code, one for research — each in its own tab, with you as the manual coordinator. AI agent orchestration flips that: one lead agent receives your goal, distributes the work, compares what comes back, and hands you a single decision. That lead-agent role is what CeoAgent's Agent Hub is built for.",
+    sections: [
+      {
+        heading: "The problem: you are the integration layer",
+        paragraphs: [
+          "Asking three models the same question means three tabs, three half-answers, and you doing the synthesis in your head. The models disagree, but nobody surfaces where or why. Orchestration removes you from the plumbing: the lead agent sends the same goal to each connected model or agent in parallel, collects the answers with their reasoning, and produces one structured output you can act on.",
+        ],
+      },
+      {
+        heading: "What good orchestration actually does",
+        paragraphs: [
+          "It is not just multi-model chat. A useful orchestrator does four things: routes (which agent gets which part of the goal), compares (where answers agree, where they conflict, and which assumptions drive the conflict), synthesizes (one verdict with actions, risks and metrics — not a pile of transcripts), and remembers (the decision and its review dates, so the next brief starts from the last verdict).",
+        ],
+        bullets: [
+          "Route: send the goal to the agents best suited to it, in parallel",
+          "Compare: surface disagreement explicitly instead of averaging it away",
+          "Synthesize: one decision memo — verdict, why, 7/30/90 actions, risks, metrics",
+          "Remember: save the memo and revisit it when the checkpoints come due",
+        ],
+      },
+      {
+        heading: "How CeoAgent Agent Hub works today",
+        paragraphs: [
+          "Agent Hub early access is live for signed-in users: connect ChatGPT (OpenAI), Claude (Anthropic), Gemini (Google) or OpenRouter with your own API keys, delegate one goal to all of them at once, compare the answer cards, then synthesize a decision memo that includes a 'where your agents disagreed' section. Your keys stay on your device, never in our database. Full autonomy — CeoAgent distributing work and taking routine decisions within limits you set — and specialised agents via API/MCP are Coming Soon.",
+          "Start with the free demo and sample memo to see the output format, then open Agent Hub when you are ready to connect your own models.",
+        ],
+      },
+      {
+        heading: "Orchestration guardrails that matter",
+        paragraphs: [
+          "Autonomy without limits is how agents spend money or send messages you never approved. A serious orchestrator lets you set the level per agent and per decision type: ask me first, decide and report, or autopilot within limits — with money limits, external-send approval rules, irreversible actions escalated to you, and every decision logged. That control layer is part of CeoAgent's Coming Soon autonomy design, and the reason the memo — not the chat — is the unit of output.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What is AI agent orchestration?",
+        answer:
+          "Coordinating multiple AI models or agents from one place: a lead agent distributes a goal, compares the answers, surfaces disagreement, and synthesizes one decision instead of leaving you to merge tabs by hand.",
+      },
+      {
+        question: "Can I try agent orchestration for free?",
+        answer:
+          "The CeoAgent demo and sample memo are free to explore. Agent Hub early access works with your own provider API keys (BYOK), so you can start with a provider free tier where one is offered and pay only your provider for usage beyond it.",
+      },
+    ],
+  },
+  {
+    slug: "multi-agent-decision-making",
+    keyword: "multi-agent decision making",
+    title: "Multi-Agent Decision Making: Better Calls From Disagreeing Models | CeoAgent",
+    description:
+      "How multi-agent decision making works: ask several AI models the same goal, surface where they disagree, and synthesize one decision memo with actions and risks.",
+    h1: "Multi-agent decision making: use disagreement, don't average it away",
+    intro:
+      "One AI model gives you one confident answer. Several models given the same goal often disagree — on assumptions, risks, even the verdict. That disagreement is not noise; it is the most useful part. Multi-agent decision making turns it into a better call by comparing answers explicitly and synthesizing one decision memo.",
+    sections: [
+      {
+        heading: "Why a single model answer is fragile",
+        paragraphs: [
+          "A single answer hides its assumptions. If the model silently assumes your churn stays flat or your hire ramps in 60 days, the verdict inherits that guess without labeling it. Ask a second and third model the same goal with the same numbers and the hidden assumptions collide: one stresses runway, another stresses pipeline coverage, a third questions the timeline. Now you can see which assumption actually carries the decision.",
+        ],
+      },
+      {
+        heading: "The multi-agent workflow, step by step",
+        paragraphs: [
+          "State the goal and constraint once, with your numbers. Send it to each connected model in parallel so answers are independent, not anchored on each other. Compare: where do they agree (probably safe ground), where do they disagree (the real decision), and what evidence would settle it. Then synthesize one memo — verdict, why, 7/30/90 actions, risks with mitigations, metrics, open questions — with the disagreement section kept visible, not smoothed over.",
+        ],
+        bullets: [
+          "Same goal, same numbers, independent answers — no anchoring",
+          "Agreement map: what every model accepts vs what only one claims",
+          "Disagreement section: the assumption each side depends on",
+          "One memo out: verdict and dated actions, not three transcripts",
+        ],
+      },
+      {
+        heading: "Where this fits founder and executive calls",
+        paragraphs: [
+          "Hiring pace, pricing changes, market entry, budget allocation: expensive-to-reverse calls where one perspective is a liability. Multi-agent comparison is cheapest exactly where the decision is most expensive — a few model calls against a hire, a quarter of burn, or a pricing mistake. CeoAgent's Agent Hub runs this workflow today in early access: connect your own OpenAI, Anthropic, Google or OpenRouter keys, delegate, compare, synthesize. See the decision memo format first in the free demo.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Does asking more models actually improve decisions?",
+        answer:
+          "It improves the visibility of assumptions. Independent answers that disagree show you which variable the verdict depends on, so you can check that variable instead of trusting one confident paragraph.",
+      },
+      {
+        question: "What do I get at the end — three answers or one?",
+        answer:
+          "One decision memo: verdict, reasoning, 7/30/90 actions, risks, metrics, open questions — plus an explicit section on where your agents disagreed, so the synthesis stays auditable.",
+      },
+    ],
+  },
+  {
+    slug: "bring-your-own-key-ai",
+    keyword: "bring your own key ai byok",
+    title: "Bring Your Own Key (BYOK) AI, Explained | CeoAgent",
+    description:
+      "BYOK explained: use your own OpenAI, Anthropic, Google or OpenRouter API keys inside an AI product — what it costs, where keys are stored, and how CeoAgent handles them.",
+    h1: "Bring your own key (BYOK) AI, explained",
+    intro:
+      "Bring your own key — BYOK — means an AI product runs on your provider API keys instead of reselling you model access at a markup. You connect keys from providers like OpenAI, Anthropic, Google or OpenRouter, usage is billed by the provider on your account, and the product charges for the workflow around the models, not the tokens.",
+    sections: [
+      {
+        heading: "Why BYOK is good for users",
+        paragraphs: [
+          "Model access has become a commodity; the value is in what a product does with several models at once. With BYOK you keep your own provider relationship, your own spending limits and your own model choices. You can start with a provider free tier where one is offered, set hard caps in the provider dashboard, and revoke a key any time without asking the product's permission. There is no token markup hiding in a subscription.",
+        ],
+        bullets: [
+          "Your keys, your provider billing, your spending caps",
+          "Start on a provider free tier where offered; pay the provider only beyond it",
+          "Choose models per task instead of accepting one bundled model",
+          "Revoke or rotate a key instantly in the provider dashboard",
+        ],
+      },
+      {
+        heading: "The question that matters: where are keys stored?",
+        paragraphs: [
+          "BYOK is only as safe as the key handling. The safest designs keep keys on your device and send them per request over HTTPS to a server that proxies the provider call without storing or logging them. CeoAgent Agent Hub works exactly that way in early access: keys live only in your browser's local storage, are shown masked, can be removed in one click, and are never stored in our database or written into saved reports.",
+        ],
+      },
+      {
+        heading: "BYOK in CeoAgent Agent Hub",
+        paragraphs: [
+          "Connect any subset of OpenAI, Anthropic, Google (Gemini) and OpenRouter, test each connection, then delegate one goal to all connected models in parallel. Compare the answers, pick a synthesizer, and get one decision memo including where your agents disagreed — saved to your account without any key material in it. Explore the free demo and sample memo first; Agent Hub early access is live for signed-in users, and full autonomy with specialised API/MCP agents is Coming Soon.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What does BYOK cost?",
+        answer:
+          "Whatever your provider charges for the calls you make — often nothing while you are inside a provider free tier, and typically cents per memo beyond it. CeoAgent does not mark up your tokens.",
+      },
+      {
+        question: "Are my API keys stored on CeoAgent servers?",
+        answer:
+          "No. In Agent Hub early access your keys stay in your browser's local storage on your device, travel per request over HTTPS to proxy the provider call, and are never stored in our database or logged.",
+      },
+    ],
+  },
 ];
 
 export const guideBySlug = (slug: string) => guides.find((g) => g.slug === slug);

@@ -24,6 +24,9 @@ describe("Public sitemap", () => {
         "/guides/how-to-write-a-decision-memo",
         "/guides/weekly-executive-brief-template",
         "/guides/founder-decision-making-framework",
+        "/guides/ai-agent-orchestration",
+        "/guides/multi-agent-decision-making",
+        "/guides/bring-your-own-key-ai",
         ...engines.map((engine) => `/engines/${engine.slug}`),
       ].sort(),
     );
