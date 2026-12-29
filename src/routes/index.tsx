@@ -333,6 +333,21 @@ function Index() {
         </div>
       </section>
 
+      {/* Agent Hub vision */}
+      <section id="agent-hub" className="border-b border-border px-6 py-20">
+        <div className="mx-auto max-w-6xl">
+          <motion.div {...fadeUp} className="max-w-3xl">
+            <span className="inline-flex items-center gap-2 rounded-full border border-gold/60 bg-gold/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-gold shadow-glow"><Gem className="h-3.5 w-3.5 icon-pulse" /> Coming Soon · Agent Hub</span>
+            <h2 className="mt-6 text-3xl font-bold sm:text-4xl">Soon: one comprehensive agent for all your work.</h2>
+            <p className="mt-4 text-muted-foreground">Add your agents — research, marketing, sales, finance, operations, support, coding, admin — and CeoAgent will distribute all your work across them, take routine decisions itself within your limits to keep things moving, and give you one summary of everything. You set the goal; CeoAgent runs the team.</p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Button asChild variant="gold" className="h-12 px-6"><a href="/agent-hub">Explore the Agent Hub vision <ArrowRight /></a></Button>
+              <Button asChild variant="premium" className="breathing h-12 px-6"><Link to="/try">Try the demo today <ArrowRight /></Link></Button>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
       {/* Capabilities */}
       <SIChatDemo />
       <Capabilities />
@@ -400,7 +415,7 @@ function Index() {
           <div className="grid gap-12 pb-16 md:grid-cols-[2fr_1fr_1fr_1fr]">
             <div><Logo /><p className="mt-5 text-xl font-semibold">CeoAgent.si</p><p className="mt-3 max-w-xs text-sm leading-relaxed text-muted-foreground">Your AI chief of staff.<br />Decision memos and weekly briefs.</p><a href={CONTACT} className="mt-6 inline-flex items-center gap-2 text-sm text-gold"><Mail className="h-4 w-4" /> Support <ArrowUpRight className="h-3 w-3" /></a></div>
             <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Platform</h3><nav aria-label="Platform" className="mt-6 flex flex-col gap-4 text-sm"><a className="nav-link" href="#capabilities">Capabilities</a><a className="nav-link" href="#audiences">Who it is for</a><a className="nav-link" href="#how-it-works">How It Works</a><a className="nav-link" href="#security">Trust &amp; Privacy</a></nav></div>
-            <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Company</h3><nav aria-label="Company" className="mt-6 flex flex-col gap-4 text-sm"><a className="nav-link" href="/try">Try the demo</a><a className="nav-link" href="#sample-memo">Sample memo</a><a className="nav-link" href="#waitlist">Join the list</a><a className="nav-link" href="/decision-memo">Decision memo</a><a className="nav-link" href="/decision-memo-template">Memo template</a><a className="nav-link" href="/guides">Guides</a><a className="nav-link" href="/for-founders">For founders</a><a className="nav-link" href="/for-executives">For executives</a><a className="nav-link" href="/for-agencies">For agencies</a><a className="nav-link" href={`${CONTACT}?subject=${encodeURIComponent("Offer for CeoAgent.si domain")}`}>Domain for sale — make an offer</a></nav></div>
+            <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Company</h3><nav aria-label="Company" className="mt-6 flex flex-col gap-4 text-sm"><a className="nav-link" href="/try">Try the demo</a><a className="nav-link" href="#sample-memo">Sample memo</a><a className="nav-link" href="#waitlist">Join the list</a><a className="nav-link" href="/decision-memo">Decision memo</a><a className="nav-link" href="/decision-memo-template">Memo template</a><a className="nav-link" href="/agent-hub">Agent Hub (Coming Soon)</a><a className="nav-link" href="/guides">Guides</a><a className="nav-link" href="/for-founders">For founders</a><a className="nav-link" href="/for-executives">For executives</a><a className="nav-link" href="/for-agencies">For agencies</a><a className="nav-link" href={`${CONTACT}?subject=${encodeURIComponent("Offer for CeoAgent.si domain")}`}>Domain for sale — make an offer</a></nav></div>
             <div><h3 className="text-xs font-semibold uppercase text-muted-foreground">Trust & Legal</h3><nav aria-label="Trust and legal" className="mt-6 flex flex-col gap-4 text-sm"><LegalLinks /><a href="#security" className="nav-link">Security</a></nav></div>
           </div>
           <div className="flex flex-col justify-between gap-5 border-t border-border pt-7 text-xs text-muted-foreground sm:flex-row"><p>© 2026 CeoAgent.si. All rights reserved.</p><p>For founders, executives &amp; agencies</p></div>

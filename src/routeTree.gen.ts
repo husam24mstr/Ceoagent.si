@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AgentHubRouteImport } from './routes/agent-hub'
 import { Route as AppRouteImport } from './routes/app'
 import { Route as DecisionMemoRouteImport } from './routes/decision-memo'
 import { Route as DecisionMemoTemplateRouteImport } from './routes/decision-memo-template'
@@ -29,6 +30,11 @@ import { Route as GuidesSlugRouteImport } from './routes/guides.$slug'
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AgentHubRoute = AgentHubRouteImport.update({
+  id: '/agent-hub',
+  path: '/agent-hub',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AppRoute = AppRouteImport.update({
@@ -109,6 +115,7 @@ const GuidesSlugRoute = GuidesSlugRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/agent-hub': typeof AgentHubRoute
   '/app': typeof AppRoute
   '/decision-memo': typeof DecisionMemoRoute
   '/decision-memo-template': typeof DecisionMemoTemplateRoute
@@ -127,6 +134,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/agent-hub': typeof AgentHubRoute
   '/app': typeof AppRoute
   '/decision-memo': typeof DecisionMemoRoute
   '/decision-memo-template': typeof DecisionMemoTemplateRoute
@@ -146,6 +154,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/agent-hub': typeof AgentHubRoute
   '/app': typeof AppRoute
   '/decision-memo': typeof DecisionMemoRoute
   '/decision-memo-template': typeof DecisionMemoTemplateRoute
@@ -166,6 +175,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/agent-hub'
     | '/app'
     | '/decision-memo'
     | '/decision-memo-template'
@@ -184,6 +194,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/agent-hub'
     | '/app'
     | '/decision-memo'
     | '/decision-memo-template'
@@ -202,6 +213,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/agent-hub'
     | '/app'
     | '/decision-memo'
     | '/decision-memo-template'
@@ -221,6 +233,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AgentHubRoute: typeof AgentHubRoute
   AppRoute: typeof AppRoute
   DecisionMemoRoute: typeof DecisionMemoRoute
   DecisionMemoTemplateRoute: typeof DecisionMemoTemplateRoute
@@ -245,6 +258,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/agent-hub': {
+      id: '/agent-hub'
+      path: '/agent-hub'
+      fullPath: '/agent-hub'
+      preLoaderRoute: typeof AgentHubRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/app': {
@@ -357,6 +377,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AgentHubRoute: AgentHubRoute,
   AppRoute: AppRoute,
   DecisionMemoRoute: DecisionMemoRoute,
   DecisionMemoTemplateRoute: DecisionMemoTemplateRoute,

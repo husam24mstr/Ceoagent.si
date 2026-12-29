@@ -13,6 +13,7 @@ describe("Public sitemap", () => {
         "/",
         "/pricing",
         "/try",
+        "/agent-hub",
         "/decision-memo",
         "/decision-memo-template",
         "/for-founders",

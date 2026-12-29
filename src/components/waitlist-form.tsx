@@ -4,14 +4,14 @@ import { Button } from "@/components/ui/button";
 import { CONTACT_EMAIL } from "@/lib/brand";
 import { submitWaitlist, waitlistSchema } from "@/lib/waitlist";
 
-export function WaitlistForm() {
+export function WaitlistForm({ source = "website" }: { source?: string }) {
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [status, setStatus] = useState<"idle" | "submitting" | "stored" | "not_configured" | "error">("idle");
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
     const form = event.currentTarget;
     const data = new FormData(form);
-    const input = { name: data.get("name"), email: data.get("email"), audience: data.get("audience"), companyWebsite: data.get("companyWebsite") ?? "" };
+    const input = { name: data.get("name"), email: data.get("email"), audience: data.get("audience"), source, companyWebsite: data.get("companyWebsite") ?? "" };
     const parsed = waitlistSchema.safeParse(input);
     if (!parsed.success) {
       setErrors(Object.fromEntries(parsed.error.issues.map((issue) => [String(issue.path[0]), issue.message])));
