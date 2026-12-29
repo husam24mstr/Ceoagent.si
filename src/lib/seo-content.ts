@@ -461,12 +461,12 @@ export const guides: Guide[] = [
   {
     slug: "ai-agent-orchestration",
     keyword: "ai agent orchestration",
-    title: "AI Agent Orchestration: One Agent Leading Your Other Agents | CeoAgent",
+    title: "SI Agent Orchestration: One Agent Leading Your Other Agents | CeoAgent",
     description:
-      "What AI agent orchestration means in practice: connect the models and agents you already use, delegate one goal, compare answers, and get one decision memo.",
-    h1: "AI agent orchestration: one agent leading your other agents",
+      "SI agent orchestration (AI agent orchestration) in practice: connect the models and agents you already use, delegate one goal, compare answers, and get one decision memo.",
+    h1: "SI agent orchestration: one agent leading your other agents",
     intro:
-      "Most people now work with several AI models and specialised agents — one for writing, one for code, one for research — each in its own tab, with you as the manual coordinator. AI agent orchestration flips that: one lead agent receives your goal, distributes the work, compares what comes back, and hands you a single decision. That lead-agent role is what CeoAgent's Agent Hub is built for.",
+      "Most people now work with several models and specialised SI agents — one for writing, one for code, one for research — each in its own tab, with you as the manual coordinator. SI agent orchestration flips that: one lead agent receives your goal, distributes the work, compares what comes back, and hands you a single decision. That lead-agent role is what CeoAgent's Agent Hub is built for.",
     sections: [
       {
         heading: "The problem: you are the integration layer",
@@ -502,9 +502,9 @@ export const guides: Guide[] = [
     ],
     faqs: [
       {
-        question: "What is AI agent orchestration?",
+        question: "What is SI agent orchestration?",
         answer:
-          "Coordinating multiple AI models or agents from one place: a lead agent distributes a goal, compares the answers, surfaces disagreement, and synthesizes one decision instead of leaving you to merge tabs by hand.",
+          "Coordinating multiple SI agents and models from one place: a lead agent distributes a goal, compares the answers, surfaces disagreement, and synthesizes one decision instead of leaving you to merge tabs by hand.",
       },
       {
         question: "Can I try agent orchestration for free?",
@@ -518,10 +518,10 @@ export const guides: Guide[] = [
     keyword: "multi-agent decision making",
     title: "Multi-Agent Decision Making: Better Calls From Disagreeing Models | CeoAgent",
     description:
-      "How multi-agent decision making works: ask several AI models the same goal, surface where they disagree, and synthesize one decision memo with actions and risks.",
+      "How multi-agent decision making works: ask several SI agents the same goal, surface where they disagree, and synthesize one decision memo with actions and risks.",
     h1: "Multi-agent decision making: use disagreement, don't average it away",
     intro:
-      "One AI model gives you one confident answer. Several models given the same goal often disagree — on assumptions, risks, even the verdict. That disagreement is not noise; it is the most useful part. Multi-agent decision making turns it into a better call by comparing answers explicitly and synthesizing one decision memo.",
+      "One model gives you one confident answer. Several models given the same goal often disagree — on assumptions, risks, even the verdict. That disagreement is not noise; it is the most useful part. Multi-agent decision making turns it into a better call by comparing answers explicitly and synthesizing one decision memo.",
     sections: [
       {
         heading: "Why a single model answer is fragile",
@@ -564,12 +564,12 @@ export const guides: Guide[] = [
   {
     slug: "bring-your-own-key-ai",
     keyword: "bring your own key ai byok",
-    title: "Bring Your Own Key (BYOK) AI, Explained | CeoAgent",
+    title: "Bring Your Own Key (BYOK) for SI Agents, Explained | CeoAgent",
     description:
-      "BYOK explained: use your own OpenAI, Anthropic, Google or OpenRouter API keys inside an AI product — what it costs, where keys are stored, and how CeoAgent handles them.",
-    h1: "Bring your own key (BYOK) AI, explained",
+      "BYOK explained: use your own OpenAI, Anthropic, Google or OpenRouter API keys inside an SI product — what it costs, where keys are stored, and how CeoAgent handles them.",
+    h1: "Bring your own key (BYOK) for SI agents, explained",
     intro:
-      "Bring your own key — BYOK — means an AI product runs on your provider API keys instead of reselling you model access at a markup. You connect keys from providers like OpenAI, Anthropic, Google or OpenRouter, usage is billed by the provider on your account, and the product charges for the workflow around the models, not the tokens.",
+      "Bring your own key — BYOK — means an SI product runs on your provider API keys instead of reselling you model access at a markup. You connect keys from providers like OpenAI, Anthropic, Google or OpenRouter, usage is billed by the provider on your account, and the product charges for the workflow around the models, not the tokens.",
     sections: [
       {
         heading: "Why BYOK is good for users",

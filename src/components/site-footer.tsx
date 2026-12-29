@@ -60,7 +60,7 @@ export function SiteFooter() {
               <span className="text-lg font-semibold">CeoAgent</span>
             </p>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">
-              Your AI chief of staff. Decision memos and weekly briefs.
+              Your SI chief of staff. Decision memos and weekly briefs.
               <span className="mt-2 block font-medium text-gold">
                 CeoAgent.si — .si for Super Intelligence
               </span>

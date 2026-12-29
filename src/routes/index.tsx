@@ -31,6 +31,7 @@ import { WaitlistForm } from "@/components/waitlist-form";
 import { SampleMemoPreview } from "@/components/sample-memo";
 import { engines } from "@/lib/engines";
 import { SiteFooter } from "@/components/site-footer";
+import { SiExplanation } from "@/components/si-explanation";
 import { OG_IMAGE_URL, softwareApplicationJsonLd } from "@/lib/seo-head";
 
 function NeuralVisual() {
@@ -270,7 +271,7 @@ function Index() {
         <div className="mx-auto max-w-6xl px-6 py-20 sm:py-24">
           <motion.div {...fadeUp} className="max-w-2xl">
             <span className="inline-flex items-center gap-2 rounded-full border border-gold/60 bg-gold/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-gold shadow-glow"><Gem className="h-3.5 w-3.5 icon-pulse" /> Coming Soon · Full product &amp; plans — demo available today</span>
-            <h1 className="mt-7 max-w-2xl text-5xl font-semibold leading-tight sm:text-6xl">A decision agent for founders, executives &amp; agencies.</h1>
+            <h1 className="mt-7 max-w-2xl text-5xl font-semibold leading-tight sm:text-6xl">Your SI chief of staff for founders, executives &amp; agencies.</h1>
             <h2 className="mt-6 max-w-xl text-2xl font-medium leading-tight text-primary sm:text-3xl">Your situation in. A decision memo out.</h2>
             <p className="mt-4 text-sm font-medium text-gold">CeoAgent.si — .si for Super Intelligence</p>
             <p className="mt-6 max-w-lg text-base leading-relaxed text-muted-foreground sm:text-lg">Describe a decision you face, add your numbers, and CeoAgent returns a structured decision memo: a clear verdict, why, actions for the next 7/30/90 days, risks, and metrics to watch. Try the demo free — no account needed.</p>
@@ -290,6 +291,8 @@ function Index() {
           ))}
         </div>
       </section>
+
+      <SiExplanation />
 
       {/* How it works */}
       <section id="how-it-works" className="border-b border-border px-6 py-20">

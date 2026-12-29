@@ -90,7 +90,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "CeoAgent turns your situation and numbers into a decision memo and weekly executive brief for founders, executives, and agencies.",
       },
-      { property: "og:title", content: "CeoAgent | Your AI chief of staff" },
+      { property: "og:title", content: "CeoAgent | Your SI chief of staff" },
       {
         property: "og:description",
         content:
