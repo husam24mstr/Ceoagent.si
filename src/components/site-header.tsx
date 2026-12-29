@@ -19,6 +19,9 @@ export function SiteHeader() {
           <Button asChild variant="ghost" className="hidden px-2 md:inline-flex md:px-4">
             <a href="/#sample-memo">Sample memo</a>
           </Button>
+          <Button asChild variant="ghost" className="hidden px-2 lg:inline-flex lg:px-4">
+            <Link to="/guides">Guides</Link>
+          </Button>
           <Button asChild variant="ghost" className="px-2 sm:px-4">
             <Link to="/login">Sign in</Link>
           </Button>

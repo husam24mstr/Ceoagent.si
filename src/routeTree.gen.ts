@@ -11,6 +11,11 @@
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AppRouteImport } from './routes/app'
+import { Route as DecisionMemoRouteImport } from './routes/decision-memo'
+import { Route as DecisionMemoTemplateRouteImport } from './routes/decision-memo-template'
+import { Route as ForAgenciesRouteImport } from './routes/for-agencies'
+import { Route as ForExecutivesRouteImport } from './routes/for-executives'
+import { Route as ForFoundersRouteImport } from './routes/for-founders'
 import { Route as LoginRouteImport } from './routes/login'
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as SignupRouteImport } from './routes/signup'
@@ -18,6 +23,8 @@ import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as TryRouteImport } from './routes/try'
 import { Route as ApiStripeWebhookRouteImport } from './routes/api.stripe-webhook'
 import { Route as EnginesSlugRouteImport } from './routes/engines.$slug'
+import { Route as GuidesIndexRouteImport } from './routes/guides.index'
+import { Route as GuidesSlugRouteImport } from './routes/guides.$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -27,6 +34,31 @@ const IndexRoute = IndexRouteImport.update({
 const AppRoute = AppRouteImport.update({
   id: '/app',
   path: '/app',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DecisionMemoRoute = DecisionMemoRouteImport.update({
+  id: '/decision-memo',
+  path: '/decision-memo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DecisionMemoTemplateRoute = DecisionMemoTemplateRouteImport.update({
+  id: '/decision-memo-template',
+  path: '/decision-memo-template',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ForAgenciesRoute = ForAgenciesRouteImport.update({
+  id: '/for-agencies',
+  path: '/for-agencies',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ForExecutivesRoute = ForExecutivesRouteImport.update({
+  id: '/for-executives',
+  path: '/for-executives',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ForFoundersRoute = ForFoundersRouteImport.update({
+  id: '/for-founders',
+  path: '/for-founders',
   getParentRoute: () => rootRouteImport,
 } as any)
 const LoginRoute = LoginRouteImport.update({
@@ -64,10 +96,25 @@ const EnginesSlugRoute = EnginesSlugRouteImport.update({
   path: '/engines/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const GuidesIndexRoute = GuidesIndexRouteImport.update({
+  id: '/guides/',
+  path: '/guides/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GuidesSlugRoute = GuidesSlugRouteImport.update({
+  id: '/guides/$slug',
+  path: '/guides/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/app': typeof AppRoute
+  '/decision-memo': typeof DecisionMemoRoute
+  '/decision-memo-template': typeof DecisionMemoTemplateRoute
+  '/for-agencies': typeof ForAgenciesRoute
+  '/for-executives': typeof ForExecutivesRoute
+  '/for-founders': typeof ForFoundersRoute
   '/login': typeof LoginRoute
   '/pricing': typeof PricingRoute
   '/signup': typeof SignupRoute
@@ -75,10 +122,17 @@ export interface FileRoutesByFullPath {
   '/try': typeof TryRoute
   '/api/stripe-webhook': typeof ApiStripeWebhookRoute
   '/engines/$slug': typeof EnginesSlugRoute
+  '/guides/$slug': typeof GuidesSlugRoute
+  '/guides/': typeof GuidesIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/app': typeof AppRoute
+  '/decision-memo': typeof DecisionMemoRoute
+  '/decision-memo-template': typeof DecisionMemoTemplateRoute
+  '/for-agencies': typeof ForAgenciesRoute
+  '/for-executives': typeof ForExecutivesRoute
+  '/for-founders': typeof ForFoundersRoute
   '/login': typeof LoginRoute
   '/pricing': typeof PricingRoute
   '/signup': typeof SignupRoute
@@ -86,11 +140,18 @@ export interface FileRoutesByTo {
   '/try': typeof TryRoute
   '/api/stripe-webhook': typeof ApiStripeWebhookRoute
   '/engines/$slug': typeof EnginesSlugRoute
+  '/guides/$slug': typeof GuidesSlugRoute
+  '/guides': typeof GuidesIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
   '/app': typeof AppRoute
+  '/decision-memo': typeof DecisionMemoRoute
+  '/decision-memo-template': typeof DecisionMemoTemplateRoute
+  '/for-agencies': typeof ForAgenciesRoute
+  '/for-executives': typeof ForExecutivesRoute
+  '/for-founders': typeof ForFoundersRoute
   '/login': typeof LoginRoute
   '/pricing': typeof PricingRoute
   '/signup': typeof SignupRoute
@@ -98,12 +159,19 @@ export interface FileRoutesById {
   '/try': typeof TryRoute
   '/api/stripe-webhook': typeof ApiStripeWebhookRoute
   '/engines/$slug': typeof EnginesSlugRoute
+  '/guides/$slug': typeof GuidesSlugRoute
+  '/guides/': typeof GuidesIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
     | '/app'
+    | '/decision-memo'
+    | '/decision-memo-template'
+    | '/for-agencies'
+    | '/for-executives'
+    | '/for-founders'
     | '/login'
     | '/pricing'
     | '/signup'
@@ -111,10 +179,17 @@ export interface FileRouteTypes {
     | '/try'
     | '/api/stripe-webhook'
     | '/engines/$slug'
+    | '/guides/$slug'
+    | '/guides/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/app'
+    | '/decision-memo'
+    | '/decision-memo-template'
+    | '/for-agencies'
+    | '/for-executives'
+    | '/for-founders'
     | '/login'
     | '/pricing'
     | '/signup'
@@ -122,10 +197,17 @@ export interface FileRouteTypes {
     | '/try'
     | '/api/stripe-webhook'
     | '/engines/$slug'
+    | '/guides/$slug'
+    | '/guides'
   id:
     | '__root__'
     | '/'
     | '/app'
+    | '/decision-memo'
+    | '/decision-memo-template'
+    | '/for-agencies'
+    | '/for-executives'
+    | '/for-founders'
     | '/login'
     | '/pricing'
     | '/signup'
@@ -133,11 +215,18 @@ export interface FileRouteTypes {
     | '/try'
     | '/api/stripe-webhook'
     | '/engines/$slug'
+    | '/guides/$slug'
+    | '/guides/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AppRoute: typeof AppRoute
+  DecisionMemoRoute: typeof DecisionMemoRoute
+  DecisionMemoTemplateRoute: typeof DecisionMemoTemplateRoute
+  ForAgenciesRoute: typeof ForAgenciesRoute
+  ForExecutivesRoute: typeof ForExecutivesRoute
+  ForFoundersRoute: typeof ForFoundersRoute
   LoginRoute: typeof LoginRoute
   PricingRoute: typeof PricingRoute
   SignupRoute: typeof SignupRoute
@@ -145,6 +234,8 @@ export interface RootRouteChildren {
   TryRoute: typeof TryRoute
   ApiStripeWebhookRoute: typeof ApiStripeWebhookRoute
   EnginesSlugRoute: typeof EnginesSlugRoute
+  GuidesSlugRoute: typeof GuidesSlugRoute
+  GuidesIndexRoute: typeof GuidesIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -161,6 +252,41 @@ declare module '@tanstack/react-router' {
       path: '/app'
       fullPath: '/app'
       preLoaderRoute: typeof AppRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/decision-memo': {
+      id: '/decision-memo'
+      path: '/decision-memo'
+      fullPath: '/decision-memo'
+      preLoaderRoute: typeof DecisionMemoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/decision-memo-template': {
+      id: '/decision-memo-template'
+      path: '/decision-memo-template'
+      fullPath: '/decision-memo-template'
+      preLoaderRoute: typeof DecisionMemoTemplateRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/for-agencies': {
+      id: '/for-agencies'
+      path: '/for-agencies'
+      fullPath: '/for-agencies'
+      preLoaderRoute: typeof ForAgenciesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/for-executives': {
+      id: '/for-executives'
+      path: '/for-executives'
+      fullPath: '/for-executives'
+      preLoaderRoute: typeof ForExecutivesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/for-founders': {
+      id: '/for-founders'
+      path: '/for-founders'
+      fullPath: '/for-founders'
+      preLoaderRoute: typeof ForFoundersRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/login': {
@@ -212,12 +338,31 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EnginesSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/guides/': {
+      id: '/guides/'
+      path: '/guides'
+      fullPath: '/guides/'
+      preLoaderRoute: typeof GuidesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/guides/$slug': {
+      id: '/guides/$slug'
+      path: '/guides/$slug'
+      fullPath: '/guides/$slug'
+      preLoaderRoute: typeof GuidesSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AppRoute: AppRoute,
+  DecisionMemoRoute: DecisionMemoRoute,
+  DecisionMemoTemplateRoute: DecisionMemoTemplateRoute,
+  ForAgenciesRoute: ForAgenciesRoute,
+  ForExecutivesRoute: ForExecutivesRoute,
+  ForFoundersRoute: ForFoundersRoute,
   LoginRoute: LoginRoute,
   PricingRoute: PricingRoute,
   SignupRoute: SignupRoute,
@@ -225,6 +370,8 @@ const rootRouteChildren: RootRouteChildren = {
   TryRoute: TryRoute,
   ApiStripeWebhookRoute: ApiStripeWebhookRoute,
   EnginesSlugRoute: EnginesSlugRoute,
+  GuidesSlugRoute: GuidesSlugRoute,
+  GuidesIndexRoute: GuidesIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
