@@ -3,6 +3,7 @@ import { useServerFn } from "@tanstack/react-start";
 import { useCallback, useEffect, useState } from "react";
 import { LoaderCircle, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { AgentHubPanel } from "@/components/agent-hub-panel";
 import { MemoForm } from "@/components/memo-form";
 import { MemoResult } from "@/components/memo-result";
 import {
@@ -260,9 +261,33 @@ function AppPage() {
 
       {open && (
         <div className="mt-10">
-          <MemoResult memo={open.memo} input={open.input} />
+          <MemoResult
+            memo={open.memo}
+            input={
+              open.input && typeof open.input === "object" && "situation" in open.input
+                ? open.input
+                : undefined
+            }
+          />
         </div>
       )}
+
+      <AgentHubPanel
+        onMemoSaved={(memo, reportId, savedPlan, remaining) => {
+          setPlan(savedPlan);
+          setUsed(planLimits[savedPlan] - remaining);
+          void refresh().then(() =>
+            setOpen({
+              id: reportId,
+              title: memo.title,
+              mode: "agent-hub",
+              created_at: new Date().toISOString(),
+              input: undefined as unknown as MemoInput,
+              memo,
+            }),
+          );
+        }}
+      />
     </main>
   );
 }
