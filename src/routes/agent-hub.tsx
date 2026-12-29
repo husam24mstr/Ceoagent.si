@@ -4,6 +4,7 @@ import { ArrowRight, Check, Gem, ShieldCheck } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { WaitlistForm } from "@/components/waitlist-form";
 import { SiteFooter } from "@/components/site-footer";
+import { SiExplanation } from "@/components/si-explanation";
 import {
   agentCatalog,
   agentHubSteps,
@@ -58,7 +59,7 @@ function AgentHubPage() {
           One comprehensive agent for <span className="text-primary">all your work</span>.
         </h1>
         <p className="mt-6 max-w-3xl text-lg leading-relaxed text-muted-foreground">
-          CeoAgent is becoming the CEO of your agents. Early access is live: connect ChatGPT,
+          CeoAgent is becoming the CEO of your SI agents. Early access is live: connect ChatGPT,
           Claude, Gemini or OpenRouter with your own API keys, delegate one goal to all of them at
           once, compare their answers, and get one decision memo — including where your agents
           disagreed. Your keys stay on your device, never in our database. Full autonomy — CeoAgent
@@ -90,10 +91,14 @@ function AgentHubPage() {
           </Button>
         </div>
 
+        <div className="mt-20">
+          <SiExplanation />
+        </div>
+
         <section aria-label="Add your agents" className="mt-20">
           <p className="text-xs font-semibold uppercase text-primary">Add your agents</p>
           <h2 className="mt-3 text-3xl font-semibold sm:text-4xl">
-            Every agent you use, under one CEO.
+            Every SI agent you use, under one CEO.
           </h2>
           <p className="mt-4 max-w-3xl leading-relaxed text-muted-foreground">
             Connect models — ChatGPT, Claude, Gemini, OpenRouter — with your own API keys, and add

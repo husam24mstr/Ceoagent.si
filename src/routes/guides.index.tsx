@@ -26,7 +26,7 @@ function GuidesIndex() {
           Decision-making guides, built on real numbers
         </h1>
         <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted-foreground">
-          How to write a decision memo, run a weekly executive brief, orchestrate your AI agents,
+          How to write a decision memo, run a weekly executive brief, orchestrate your SI agents,
           and make founder calls you can audit later. Each guide uses the same verdict / actions /
           risks / metrics format as the CeoAgent demo.
         </p>

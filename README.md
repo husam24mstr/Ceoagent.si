@@ -1,6 +1,6 @@
 # CeoAgent.si
 
-**Your AI chief of staff.** CeoAgent.si turns your situation and numbers into a decision memo today and a weekly executive brief that keeps priorities, risks, and owners in view.
+**Your SI chief of staff.** CeoAgent (.si = Super Intelligence, not Artificial Intelligence) turns your situation and numbers into a decision memo today and a weekly executive brief that keeps priorities, risks, and owners in view.
 
 Built for:
 
