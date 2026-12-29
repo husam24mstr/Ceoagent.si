@@ -14,6 +14,7 @@ describe("Public sitemap", () => {
         "/pricing",
         "/try",
         "/agent-hub",
+        "/make-offer",
         "/decision-memo",
         "/decision-memo-template",
         "/for-founders",

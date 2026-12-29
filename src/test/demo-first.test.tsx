@@ -41,7 +41,7 @@ describe("Demo-first site (plans deferred)", () => {
     expect(footer).toContain("Domain for sale");
     expect(footer).toContain("available for");
     expect(footer).toContain("Make an offer");
-    expect(footer).toContain("Offer for ceoagent.si domain");
+    expect(footer).toContain('href="/make-offer"');
   });
 
   it("/pricing is a coming-soon page with no plan cards or checkout", () => {

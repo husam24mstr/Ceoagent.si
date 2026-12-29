@@ -25,6 +25,6 @@ describe("Branding: CeoAgent, .si = Super Intelligence", () => {
     const footer = source("src/components/site-footer.tsx");
     expect(footer).toContain("Domain for sale:");
     expect(footer).toContain("ceoagent.si is");
-    expect(footer).toContain("Offer for ceoagent.si domain");
+    expect(footer).toContain('href="/make-offer"');
   });
 });

@@ -18,6 +18,7 @@ import { Route as ForAgenciesRouteImport } from './routes/for-agencies'
 import { Route as ForExecutivesRouteImport } from './routes/for-executives'
 import { Route as ForFoundersRouteImport } from './routes/for-founders'
 import { Route as LoginRouteImport } from './routes/login'
+import { Route as MakeOfferRouteImport } from './routes/make-offer'
 import { Route as PricingRouteImport } from './routes/pricing'
 import { Route as SignupRouteImport } from './routes/signup'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
@@ -72,6 +73,11 @@ const LoginRoute = LoginRouteImport.update({
   path: '/login',
   getParentRoute: () => rootRouteImport,
 } as any)
+const MakeOfferRoute = MakeOfferRouteImport.update({
+  id: '/make-offer',
+  path: '/make-offer',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PricingRoute = PricingRouteImport.update({
   id: '/pricing',
   path: '/pricing',
@@ -123,6 +129,7 @@ export interface FileRoutesByFullPath {
   '/for-executives': typeof ForExecutivesRoute
   '/for-founders': typeof ForFoundersRoute
   '/login': typeof LoginRoute
+  '/make-offer': typeof MakeOfferRoute
   '/pricing': typeof PricingRoute
   '/signup': typeof SignupRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -142,6 +149,7 @@ export interface FileRoutesByTo {
   '/for-executives': typeof ForExecutivesRoute
   '/for-founders': typeof ForFoundersRoute
   '/login': typeof LoginRoute
+  '/make-offer': typeof MakeOfferRoute
   '/pricing': typeof PricingRoute
   '/signup': typeof SignupRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -162,6 +170,7 @@ export interface FileRoutesById {
   '/for-executives': typeof ForExecutivesRoute
   '/for-founders': typeof ForFoundersRoute
   '/login': typeof LoginRoute
+  '/make-offer': typeof MakeOfferRoute
   '/pricing': typeof PricingRoute
   '/signup': typeof SignupRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
@@ -183,6 +192,7 @@ export interface FileRouteTypes {
     | '/for-executives'
     | '/for-founders'
     | '/login'
+    | '/make-offer'
     | '/pricing'
     | '/signup'
     | '/sitemap.xml'
@@ -202,6 +212,7 @@ export interface FileRouteTypes {
     | '/for-executives'
     | '/for-founders'
     | '/login'
+    | '/make-offer'
     | '/pricing'
     | '/signup'
     | '/sitemap.xml'
@@ -221,6 +232,7 @@ export interface FileRouteTypes {
     | '/for-executives'
     | '/for-founders'
     | '/login'
+    | '/make-offer'
     | '/pricing'
     | '/signup'
     | '/sitemap.xml'
@@ -241,6 +253,7 @@ export interface RootRouteChildren {
   ForExecutivesRoute: typeof ForExecutivesRoute
   ForFoundersRoute: typeof ForFoundersRoute
   LoginRoute: typeof LoginRoute
+  MakeOfferRoute: typeof MakeOfferRoute
   PricingRoute: typeof PricingRoute
   SignupRoute: typeof SignupRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
@@ -316,6 +329,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof LoginRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/make-offer': {
+      id: '/make-offer'
+      path: '/make-offer'
+      fullPath: '/make-offer'
+      preLoaderRoute: typeof MakeOfferRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/pricing': {
       id: '/pricing'
       path: '/pricing'
@@ -385,6 +405,7 @@ const rootRouteChildren: RootRouteChildren = {
   ForExecutivesRoute: ForExecutivesRoute,
   ForFoundersRoute: ForFoundersRoute,
   LoginRoute: LoginRoute,
+  MakeOfferRoute: MakeOfferRoute,
   PricingRoute: PricingRoute,
   SignupRoute: SignupRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
