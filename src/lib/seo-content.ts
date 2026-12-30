@@ -355,6 +355,88 @@ export const guides: Guide[] = [
     ],
   },
   {
+    slug: "chatgpt-vs-claude-vs-gemini-for-decisions",
+    keyword: "chatgpt vs claude vs gemini for business decisions",
+    title: "ChatGPT vs Claude vs Gemini for Decisions — Or Ask All Three | CeoAgent",
+    description:
+      "ChatGPT (OpenAI) vs Claude (Anthropic) vs Gemini (Google) for business decisions: honest strengths, when to use each, no fake benchmarks — and why asking all three in CeoAgent Agent Hub beats picking one.",
+    h1: "ChatGPT vs Claude vs Gemini for decisions — or ask all three",
+    intro:
+      "Founders and executives keep asking which model makes the best business decisions: ChatGPT (OpenAI), Claude (Anthropic) or Gemini (Google). The honest answer is that each is strong in different ways, the lead changes with every release, and any ranking with precise scores would be outdated or invented — so this guide gives no fake benchmarks. It explains when each tends to help, and why the better move for an expensive decision is not picking a winner at all: ask all three the same goal, see where they disagree, and synthesize one decision memo. That is SI — Super Intelligence: many intelligences, led as one — and it is what CeoAgent Agent Hub does with your own keys.",
+    sections: [
+      {
+        heading: "ChatGPT (OpenAI): the broad generalist",
+        paragraphs: [
+          "ChatGPT is usually the first model teams reach for, and for decisions its strength is breadth: strategy brainstorming, market framing, drafting the options list, and turning a messy situation into structured pros and cons. If you need a fast first pass on a hiring, pricing or growth call — or help wording the decision itself — it is a sensible default. The risk is the same as its strength: a fluent, confident answer can make a thin analysis feel finished. Treat its verdict as a draft to challenge, not a conclusion, and check the numbers it assumed on your behalf.",
+        ],
+        bullets: [
+          "Reach for it: framing options, first-pass strategy, drafting and restructuring",
+          "Watch for: confident tone outrunning the evidence you actually gave it",
+        ],
+      },
+      {
+        heading: "Claude (Anthropic): the careful reader",
+        paragraphs: [
+          "Claude tends to shine when the decision comes with long material to absorb: board notes, contracts, customer transcripts, a long memo draft. It is often the model people trust to read everything, keep track of caveats, and push back politely on weak reasoning. For decisions where the risk section matters more than the brainstorm — a market entry, a budget reallocation, a hire with real downside — that carefulness is valuable. The trade-off can be caution: a careful answer still needs you to force a verdict, a date and a reversal condition, or it stays analysis instead of becoming a decision.",
+        ],
+        bullets: [
+          "Reach for it: long documents, risk review, challenging a draft memo",
+          "Watch for: thorough analysis that stops short of committing to a verdict",
+        ],
+      },
+      {
+        heading: "Gemini (Google): the researcher in your workspace",
+        paragraphs: [
+          "Gemini's practical strength is proximity to Google's ecosystem and to current information: if your numbers live in Google Sheets, your notes in Docs and your context in Drive, asking Gemini can mean less copy-pasting and fresher grounding for market or competitor questions. For decisions that depend on what is true right now — pricing in your category, a competitor's latest move — that freshness helps. As with the others, freshness is not judgment: verify the sources behind any claim the decision depends on, and separate what it found from what it inferred.",
+        ],
+        bullets: [
+          "Reach for it: current-information questions, decisions tied to Google Workspace material",
+          "Watch for: retrieved facts blended with inference — check the sources that matter",
+        ],
+      },
+      {
+        heading: "Why picking one winner is the wrong frame",
+        paragraphs: [
+          "These are tendencies, not rankings: models update constantly, prompts and the numbers you supply matter as much as the model, and the same model can give a strong and a weak answer to the same decision on different days. More importantly, a single answer — from any of them — hides its assumptions. If the model silently assumes churn stays flat or a hire ramps in 60 days, the verdict inherits that guess without labeling it. For a cheap, reversible call, one model is fine. For an expensive-to-reverse call, the disagreement between models is exactly the information you need: it shows which variable the decision actually depends on.",
+        ],
+      },
+      {
+        heading: "Ask all three in CeoAgent Agent Hub (BYOK)",
+        paragraphs: [
+          "Agent Hub early access is live for signed-in users: connect ChatGPT (OpenAI), Claude (Anthropic), Gemini (Google) or OpenRouter with your own API keys — bring your own key (BYOK), keys stay on your device and never in our database, usage runs on your provider accounts with no token markup from us. State the goal and constraint once, with your numbers; CeoAgent delegates to all connected models in parallel so answers stay independent, shows them side by side, and synthesizes one decision memo — verdict, why, 7/30/90-day actions, risks with mitigations, metrics and open questions — including a 'where your agents disagreed' section so the synthesis stays auditable. Full autonomy and specialised API/MCP agents are Coming Soon. New to the idea? Read our SI vs AI guide first, then try the free demo to see the memo format before connecting anything.",
+        ],
+        bullets: [
+          "Same goal, same numbers, three independent answers — no anchoring",
+          "Disagreement surfaced explicitly instead of averaged away",
+          "One saved decision memo out, not three chat transcripts",
+          "Your keys, your provider billing, no token markup",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Which is best for business decisions: ChatGPT, Claude or Gemini?",
+        answer:
+          "There is no stable winner and we will not invent benchmark scores. ChatGPT (OpenAI) is a strong broad generalist for framing options, Claude (Anthropic) tends to excel at careful reading and risk review, and Gemini (Google) is handy for current information and Google Workspace material. For expensive decisions, asking all three and comparing disagreement beats picking one.",
+      },
+      {
+        question: "How do I ask ChatGPT, Claude and Gemini the same question at once?",
+        answer:
+          "In CeoAgent Agent Hub, connect the models with your own API keys (BYOK), state one goal with your numbers, and delegate in parallel. You get side-by-side answers plus one synthesized decision memo including where your agents disagreed.",
+      },
+      {
+        question: "What does BYOK cost, and where are my keys stored?",
+        answer:
+          "Usage is billed by each provider on your own account — often nothing inside a provider free tier where one is offered — and CeoAgent adds no token markup. Keys stay in your browser's local storage on your device, are sent per request over HTTPS, and are never stored in our database or logged.",
+      },
+      {
+        question: "Can I try CeoAgent before connecting any model?",
+        answer:
+          "Yes — the demo and clearly labeled sample memo are free with no account, so you can judge the decision-memo format first. Agent Hub early access is live for signed-in users; full autonomy is Coming Soon.",
+      },
+    ],
+  },
+  {
     slug: "how-to-write-a-decision-memo",
     keyword: "how to write a decision memo",
     title: "How to Write a Decision Memo (Step by Step) | CeoAgent",
