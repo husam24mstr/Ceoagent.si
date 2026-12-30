@@ -93,6 +93,40 @@ export function SiteFooter() {
         </div>
         <div className="flex flex-col justify-between gap-4 border-t border-border pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center">
           <p>© 2026 CeoAgent. All rights reserved.</p>
+          <div className="flex flex-wrap items-center gap-3">
+            <a
+              href="https://www.uneed.best/tool/ceoagent"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="CeoAgent on Uneed"
+              className="inline-flex items-center opacity-80 transition-opacity hover:opacity-100"
+            >
+              <img
+                src="https://www.uneed.best/EMBED2.png"
+                alt="Featured on Uneed"
+                width={120}
+                height={30}
+                loading="lazy"
+                className="h-[30px] w-auto rounded"
+              />
+            </a>
+            <a
+              href="https://aiagentsdirectory.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="CeoAgent on AI Agents Directory"
+              className="inline-flex items-center opacity-80 transition-opacity hover:opacity-100"
+            >
+              <img
+                src="https://aiagentsdirectory.com/featured-badge.svg"
+                alt="Featured on AI Agents Directory"
+                width={140}
+                height={30}
+                loading="lazy"
+                className="h-[30px] w-auto rounded"
+              />
+            </a>
+          </div>
           <LegalLinks />
         </div>
       </div>
