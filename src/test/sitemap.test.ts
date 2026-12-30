@@ -22,6 +22,7 @@ describe("Public sitemap", () => {
         "/for-agencies",
         "/guides",
         "/guides/super-intelligence-si-vs-ai",
+        "/guides/chatgpt-vs-claude-vs-gemini-for-decisions",
         "/guides/how-to-write-a-decision-memo",
         "/guides/weekly-executive-brief-template",
         "/guides/founder-decision-making-framework",
