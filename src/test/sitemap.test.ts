@@ -21,6 +21,7 @@ describe("Public sitemap", () => {
         "/for-executives",
         "/for-agencies",
         "/guides",
+        "/guides/super-intelligence-si-vs-ai",
         "/guides/how-to-write-a-decision-memo",
         "/guides/weekly-executive-brief-template",
         "/guides/founder-decision-making-framework",
