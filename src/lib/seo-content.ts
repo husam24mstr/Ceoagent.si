@@ -285,6 +285,76 @@ export const seoPages: Record<string, SeoPage> = {
 
 export const guides: Guide[] = [
   {
+    slug: "super-intelligence-si-vs-ai",
+    keyword: "super intelligence si vs ai",
+    title: "SI vs AI: Super Intelligence Explained, Honestly | CeoAgent",
+    description:
+      "SI vs AI explained: AI is one intelligence, SI (Super Intelligence) is many intelligences led as one. CeoAgent's thesis, how it gathers your SI agents, surfaces disagreement, and writes one decision memo.",
+    h1: "SI vs AI: Super Intelligence is many intelligences, led as one",
+    intro:
+      "AI — Artificial Intelligence — is one intelligence at a time: one model, one tool, one confident answer, with you coordinating everything around it. SI — Super Intelligence — is our name for what comes next: many intelligences gathered, orchestrated and synthesized into decisions no single agent would reach alone. That is the thesis behind CeoAgent, and behind the .si in ceoagent.si: .si for Super Intelligence.",
+    sections: [
+      {
+        heading: "The honest part first: SI is a thesis, not a claim",
+        paragraphs: [
+          "Nobody has built superintelligence, and CeoAgent does not claim to have. SI is a direction, not a finished state: as models multiply and specialise, the scarce skill stops being access to one smart model and becomes leadership of many — deciding which agent gets which work, where their answers conflict, and what the combined verdict should be. CeoAgent is built for that leadership layer, and we label what is live today versus Coming Soon on every page.",
+        ],
+      },
+      {
+        heading: "AI is one intelligence. SI is many, led as one",
+        paragraphs: [
+          "With AI tools, you are the integration layer: three tabs, three half-answers, and the synthesis happens in your head. With SI, a lead agent does that work — it receives your goal, distributes it to the SI agents you already use, compares what comes back, and hands you one decision you can act on and audit later.",
+        ],
+        bullets: [
+          "AI: one model, one answer, hidden assumptions, you coordinate",
+          "SI: many models and specialised agents, one lead agent coordinating",
+          "AI output: a chat transcript you still have to turn into a decision",
+          "SI output: one decision memo — verdict, why, 7/30/90 actions, risks, metrics",
+        ],
+      },
+      {
+        heading: "How CeoAgent gathers your SI agents",
+        paragraphs: [
+          "Agent Hub early access is live for signed-in users: connect ChatGPT (OpenAI), Claude (Anthropic), Gemini (Google) or OpenRouter with your own API keys — bring your own key (BYOK), so usage runs on your provider accounts with no token markup from us. Your keys stay on your device, never in our database. Delegate one goal to all connected agents in parallel, compare their answers side by side, then synthesize. Specialised agents via API/MCP and full autonomy within limits you set are Coming Soon; see Agent Hub for exactly what is live.",
+        ],
+      },
+      {
+        heading: "Disagreement is the signal, not the noise",
+        paragraphs: [
+          "Ask several agents the same goal with the same numbers and they will often disagree — on assumptions, risks, even the verdict. A single AI answer hides those assumptions; SI surfaces them. Every CeoAgent memo keeps a 'where your agents disagreed' section, so you can see which variable the decision actually depends on and check that variable instead of trusting one confident paragraph. Our guide to SI agent orchestration goes deeper on routing, comparing and synthesizing.",
+        ],
+      },
+      {
+        heading: "From many answers to one decision memo",
+        paragraphs: [
+          "The unit of SI output is not chat, it is a decision: verdict, reasoning, 7/30/90-day actions, risks with mitigations, metrics and open questions — saved to your account and exportable as Markdown. Start free: try the demo and its clearly labeled sample memo to see the format, then open Agent Hub when you are ready to connect your own agents.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What does SI mean?",
+        answer:
+          "SI means Super Intelligence: many intelligences — models and specialised agents — gathered, orchestrated and synthesized by one lead agent into decisions beyond any single agent. It is CeoAgent's thesis and the meaning of the .si in ceoagent.si.",
+      },
+      {
+        question: "Is SI the same as superintelligence?",
+        answer:
+          "No. Superintelligence as a finished, beyond-human system does not exist today, and CeoAgent does not claim it does. SI names the practical next step: leading many existing intelligences as one, with disagreement surfaced and decisions documented.",
+      },
+      {
+        question: "Which agents can CeoAgent gather today?",
+        answer:
+          "In Agent Hub early access: ChatGPT (OpenAI), Claude (Anthropic), Gemini (Google) and OpenRouter, connected with your own API keys (BYOK) that stay on your device. Specialised API/MCP agents are Coming Soon.",
+      },
+      {
+        question: "Can I try CeoAgent for free?",
+        answer:
+          "Yes — the demo and labeled sample memo are free with no account. Agent Hub early access runs on your own provider keys, so you can start with a provider free tier where one is offered.",
+      },
+    ],
+  },
+  {
     slug: "how-to-write-a-decision-memo",
     keyword: "how to write a decision memo",
     title: "How to Write a Decision Memo (Step by Step) | CeoAgent",
